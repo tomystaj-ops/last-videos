@@ -1,0 +1,21 @@
+name: Voces Inworld
+on:
+  push:
+    paths: [voces/inworld.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 voces/inworld.py 2>&1 | tee /tmp/registro.txt
+        env:
+          INWORLD_API_KEY: ${{ secrets.INWORLD_API_KEY }}
+      - run: |
+          mkdir -p voces/inworld && cp /tmp/registro.txt voces/inworld/registro.txt
+          git config user.name last-bot && git config user.email last-bot@users.noreply.github.com
+          git add voces/inworld && (git diff --cached --quiet || git commit -qm "Voces de Inworld")
+          git pull -q --rebase && git push -q
