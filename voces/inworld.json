@@ -1,28 +1,26 @@
 [
  {
-  "id": "L1",
+  "id": "menosuno_1",
   "v": "Lautaro",
-  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, like a documentary narrator] Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Levantá la cabeza. Respirá, y acomodate los guantes. Porque el próximo remate ya viene. Y ese, todavía no entró. Somos Last.",
-  "vel": 1.05
+  "t": "[speak in a deep, warm, sincere voice with a smooth, flowing pace, like telling a story to a friend] Te hicieron cinco. Perdieron. Y se fueron todos. Menos uno. El que te alcanzó la mochila, y te dijo: el sábado venimos de nuevo. No te habló del partido. Se quedó, nada más. Algún día te va a ir bien, y van a aparecer muchos. Vos acordate del que estaba ese día. Mandáselo. Somos Last.",
+  "vel": 1.08
  },
  {
-  "id": "D1",
-  "d": "Argentine man from Buenos Aires in his mid thirties, native Rioplatense Spanish accent. Deep, warm baritone voice, calm and close, smooth fluid storytelling, natural and human, like a friend telling a football story. Clean studio recording.",
-  "t": "Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Levantá la cabeza. Respirá, y acomodate los guantes. Porque el próximo remate ya viene. Y ese, todavía no entró. Somos Last."
+  "id": "contestaron_1",
+  "v": "Lautaro",
+  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, like a documentary narrator] Este arquero dibuja una cruz en el piso antes de jugar. No es brujería. Es su lugar. Les preguntamos sus manías, y contestaron. Uno se pone el guante izquierdo a los saltitos, y el derecho, caminando. Otro tiene una ropa de la suerte: tres partidos con el arco en cero. Otro va hasta la red, y cierra los ojos un ratito. Y uno, antes de entrar, se pasa por las manos la cadena que era de su abuela. ¿Y vos? Contanos la tuya. Somos Last.",
+  "vel": 1.08
  },
  {
-  "id": "D2",
-  "d": "Argentine man from Buenos Aires in his mid thirties, native Rioplatense Spanish accent. Low, resonant professional announcer voice, relaxed and confident, fluid connected phrasing without long pauses, emotional sports commercial. Clean studio recording.",
-  "t": "Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Levantá la cabeza. Respirá, y acomodate los guantes. Porque el próximo remate ya viene. Y ese, todavía no entró. Somos Last."
+  "id": "menosuno_2",
+  "v": "Lautaro",
+  "t": "[speak in a deep, warm, sincere voice with a smooth, flowing pace, like telling a story to a friend] Te hicieron cinco. Perdieron. Y se fueron todos. Menos uno. El que te alcanzó la mochila, y te dijo: el sábado venimos de nuevo. No te habló del partido. Se quedó, nada más. Algún día te va a ir bien, y van a aparecer muchos. Vos acordate del que estaba ese día. Mandáselo. Somos Last.",
+  "vel": 1.08
  },
  {
-  "id": "D3",
-  "d": "Argentine man from Buenos Aires in his mid thirties, native Rioplatense Spanish accent. Deep slightly husky voice, intimate and sincere, unhurried but fluid, expressive intonation, cinematic football documentary narrator. Clean studio recording.",
-  "t": "Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Levantá la cabeza. Respirá, y acomodate los guantes. Porque el próximo remate ya viene. Y ese, todavía no entró. Somos Last."
- },
- {
-  "id": "D4",
-  "d": "Argentine man from Buenos Aires in his mid thirties, native Rioplatense Spanish accent. Low and warm conversational voice, natural breaths, lively rhythm, trustworthy, like a goalkeeper coach talking to his players. Clean studio recording.",
-  "t": "Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Levantá la cabeza. Respirá, y acomodate los guantes. Porque el próximo remate ya viene. Y ese, todavía no entró. Somos Last."
+  "id": "contestaron_2",
+  "v": "Lautaro",
+  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, like a documentary narrator] Este arquero dibuja una cruz en el piso antes de jugar. No es brujería. Es su lugar. Les preguntamos sus manías, y contestaron. Uno se pone el guante izquierdo a los saltitos, y el derecho, caminando. Otro tiene una ropa de la suerte: tres partidos con el arco en cero. Otro va hasta la red, y cierra los ojos un ratito. Y uno, antes de entrar, se pasa por las manos la cadena que era de su abuela. ¿Y vos? Contanos la tuya. Somos Last.",
+  "vel": 1.08
  }
 ]

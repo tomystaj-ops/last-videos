@@ -1,6 +1,0 @@
-lista de https://api.inworld.ai/voices/v1/voices?languages=ES_ES&pageSize=200
-voz L1 {'processedCharactersCount': 334, 'modelId': 'inworld-tts-2'}
-voz D1 {'processedCharactersCount': 476, 'modelId': 'inworld-tts-2'}
-voz D2 {'processedCharactersCount': 489, 'modelId': 'inworld-tts-2'}
-voz D3 {'processedCharactersCount': 481, 'modelId': 'inworld-tts-2'}
-voz D4 {'processedCharactersCount': 475, 'modelId': 'inworld-tts-2'}
