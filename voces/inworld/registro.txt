@@ -1,0 +1,4 @@
+lista de https://api.inworld.ai/voices/v1/voices?languages=ES_ES&pageSize=200
+voz creador_1 {'processedCharactersCount': 523, 'modelId': 'inworld-tts-2'}
+voz creador_2 {'processedCharactersCount': 523, 'modelId': 'inworld-tts-2'}
+voz creador_3 {'processedCharactersCount': 523, 'modelId': 'inworld-tts-2'}
