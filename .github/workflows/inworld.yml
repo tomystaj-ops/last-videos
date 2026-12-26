@@ -14,6 +14,7 @@ jobs:
       - run: python3 voces/inworld.py 2>&1 | tee /tmp/registro.txt
         env:
           INWORLD_API_KEY: ${{ secrets.INWORLD_API_KEY }}
+          LISTAR: '1'
       - run: |
           mkdir -p voces/inworld && cp /tmp/registro.txt voces/inworld/registro.txt
           git config user.name last-bot && git config user.email last-bot@users.noreply.github.com
