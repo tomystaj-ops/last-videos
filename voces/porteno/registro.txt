@@ -1,0 +1,32 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+hombres 13
+hablante 03397 letras/s 21.2 tono 123 variacion 3.0 nota 5.4
+hablante 09697 letras/s 17.4 tono 140 variacion 4.5 nota 5.4
+hablante 05223 letras/s 18.9 tono 136 variacion 3.2 nota 5.1
+hablante 07508 letras/s 20.6 tono 128 variacion 2.4 nota 4.8
+hablante 08421 letras/s 18.8 tono 129 variacion 3.1 nota 4.6
+hablante 09334 letras/s 19.9 tono 142 variacion 2.3 nota 4.4
+hablante 02484 letras/s 18.3 tono 120 variacion 3.1 nota 3.9
+hablante 04310 letras/s 16.5 tono 153 variacion 4.0 nota 3.8
+hablante 01523 letras/s 19.5 tono 116 variacion 2.3 nota 3.5
+hablante 00610 letras/s 19.0 tono 115 variacion 2.6 nota 3.5
+hablante 07049 letras/s 21.6 tono 98 variacion 2.2 nota 3.4
+hablante 06136 letras/s 15.6 tono 140 variacion 3.0 nota 3.1
+hablante 08784 letras/s 16.4 tono 101 variacion 2.4 nota 1.2
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  8.19it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.21it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.20it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz 1 03397 7.5 s en 49
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz 2 09697 9.5 s en 60
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz 3 05223 8.7 s en 54
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz 4 07508 9.2 s en 58
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz 5 08421 8.4 s en 53
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz 6 09334 8.6 s en 55
