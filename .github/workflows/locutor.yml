@@ -1,0 +1,27 @@
+name: Voces locutor
+on:
+  push:
+    paths: ['voces/locutor.json']
+permissions: {contents: write}
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p /tmp/c; cd /tmp/c
+          for h in openslr.trmal.net openslr.elda.org openslr.magicdatatech.com; do
+            curl -fsSL --retry 2 -m 900 -o a.zip https://$h/resources/61/es_ar_male.zip && curl -fsSL -m 60 -o i.tsv https://$h/resources/61/line_index_male.tsv && unzip -tq a.zip && break
+          done
+          unzip -q a.zip; rm a.zip; head -2 i.tsv
+      - run: |
+          sudo apt-get -qq install -y sox libsox-fmt-all >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile librosa
+          mkdir -p voces/locutor; set -o pipefail
+          python -u voces/locutor.py 2>&1 | tee voces/locutor/registro.txt
+      - if: always()
+        run: |
+          git config user.name voz; git config user.email voz@users.noreply.github.com
+          git add voces/locutor; git commit -qm "Voces de locutor"; git pull -q --rebase; git push -q
