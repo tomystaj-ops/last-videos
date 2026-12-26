@@ -1,5 +1,0 @@
-lista de https://api.inworld.ai/voices/v1/voices?languages=ES_ES&pageSize=200
-voz menosuno_1 {'processedCharactersCount': 386, 'modelId': 'inworld-tts-2'}
-voz contestaron_1 {'processedCharactersCount': 534, 'modelId': 'inworld-tts-2'}
-voz menosuno_2 {'processedCharactersCount': 386, 'modelId': 'inworld-tts-2'}
-voz contestaron_2 {'processedCharactersCount': 534, 'modelId': 'inworld-tts-2'}

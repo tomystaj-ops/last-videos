@@ -1,26 +1,20 @@
 [
  {
-  "id": "menosuno_1",
+  "id": "creador_1",
   "v": "Lautaro",
-  "t": "[speak in a deep, warm, sincere voice with a smooth, flowing pace, like telling a story to a friend] Te hicieron cinco. Perdieron. Y se fueron todos. Menos uno. El que te alcanzó la mochila, y te dijo: el sábado venimos de nuevo. No te habló del partido. Se quedó, nada más. Algún día te va a ir bien, y van a aparecer muchos. Vos acordate del que estaba ese día. Mandáselo. Somos Last.",
+  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, lively and playful at the start] Buscamos a alguien que les dé una paliza a nuestros guantes. Barro. Sintético. Lluvia. Y sin cuidarlos nada. Cuando estén listos, vamos a elegir creadores argentinos, y les mandamos un par. Tenés que ser arquero, y pasar los cinco mil seguidores. Y grabar bien: buena luz, buen audio, ideas tuyas. Nada de videos filmados con una papa. ¿Sos vos? Mandanos la palabra creador, y contanos qué hacés en tus redes. Somos Last.",
   "vel": 1.08
  },
  {
-  "id": "contestaron_1",
+  "id": "creador_2",
   "v": "Lautaro",
-  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, like a documentary narrator] Este arquero dibuja una cruz en el piso antes de jugar. No es brujería. Es su lugar. Les preguntamos sus manías, y contestaron. Uno se pone el guante izquierdo a los saltitos, y el derecho, caminando. Otro tiene una ropa de la suerte: tres partidos con el arco en cero. Otro va hasta la red, y cierra los ojos un ratito. Y uno, antes de entrar, se pasa por las manos la cadena que era de su abuela. ¿Y vos? Contanos la tuya. Somos Last.",
-  "vel": 1.08
+  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, lively and playful at the start] Buscamos a alguien que les dé una paliza a nuestros guantes. Barro. Sintético. Lluvia. Y sin cuidarlos nada. Cuando estén listos, vamos a elegir creadores argentinos, y les mandamos un par. Tenés que ser arquero, y pasar los cinco mil seguidores. Y grabar bien: buena luz, buen audio, ideas tuyas. Nada de videos filmados con una papa. ¿Sos vos? Mandanos la palabra creador, y contanos qué hacés en tus redes. Somos Last.",
+  "vel": 1.12
  },
  {
-  "id": "menosuno_2",
+  "id": "creador_3",
   "v": "Lautaro",
-  "t": "[speak in a deep, warm, sincere voice with a smooth, flowing pace, like telling a story to a friend] Te hicieron cinco. Perdieron. Y se fueron todos. Menos uno. El que te alcanzó la mochila, y te dijo: el sábado venimos de nuevo. No te habló del partido. Se quedó, nada más. Algún día te va a ir bien, y van a aparecer muchos. Vos acordate del que estaba ese día. Mandáselo. Somos Last.",
-  "vel": 1.08
- },
- {
-  "id": "contestaron_2",
-  "v": "Lautaro",
-  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, like a documentary narrator] Este arquero dibuja una cruz en el piso antes de jugar. No es brujería. Es su lugar. Les preguntamos sus manías, y contestaron. Uno se pone el guante izquierdo a los saltitos, y el derecho, caminando. Otro tiene una ropa de la suerte: tres partidos con el arco en cero. Otro va hasta la red, y cierra los ojos un ratito. Y uno, antes de entrar, se pasa por las manos la cadena que era de su abuela. ¿Y vos? Contanos la tuya. Somos Last.",
+  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, lively and playful at the start] Buscamos a alguien que les dé una paliza a nuestros guantes. Barro. Sintético. Lluvia. Y sin cuidarlos nada. Cuando estén listos, vamos a elegir creadores argentinos, y les mandamos un par. Tenés que ser arquero, y pasar los cinco mil seguidores. Y grabar bien: buena luz, buen audio, ideas tuyas. Nada de videos filmados con una papa. ¿Sos vos? Mandanos la palabra creador, y contanos qué hacés en tus redes. Somos Last.",
   "vel": 1.08
  }
 ]
