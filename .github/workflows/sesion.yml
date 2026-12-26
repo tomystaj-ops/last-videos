@@ -1,0 +1,17 @@
+name: Sesion de voz
+on:
+  push:
+    paths: ['voces/sesion.py']
+permissions: {contents: write}
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name voz; git config user.email voz@users.noreply.github.com
+          sudo apt-get -qq install -y sox libsox-fmt-all >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile
+          python -u voces/sesion.py
