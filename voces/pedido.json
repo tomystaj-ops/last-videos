@@ -1,0 +1,21 @@
+{
+ "id": "67_provincias",
+ "texto": "En nueve provincias, no hay arqueros. O eso parece. Contamos de dónde nos escriben. Quinta, Salta. Cuarta, Chaco. Tercera, Mendoza. Segunda, Córdoba. Y primera, Buenos Aires, con el treinta y siete por ciento. ¿Y sabés quién les gana a Córdoba y a Mendoza juntas? México. Neuquén, Jujuy, Formosa, ¿hay alguien ahí? Si falta la tuya, comentá tu provincia. Somos Last.",
+ "voces": [
+  {
+   "id": "a",
+   "seed": 7,
+   "instruct": "Male voice, native speaker of Rioplatense Spanish from Buenos Aires, Argentina, with a natural porteño accent and melody. Around 28 years old, warm and friendly, talking casually to a friend, confident, slightly playful, fast but very clear at the start, like a real football content creator. Not a radio announcer."
+  },
+  {
+   "id": "b",
+   "seed": 21,
+   "instruct": "Male voice, native speaker of Rioplatense Spanish from Buenos Aires, Argentina, with a natural porteño accent and melody. Around 35 years old, medium-low warm timbre, relaxed storyteller, natural pauses, subtle humor, intimate close-microphone sound, clear diction, realistic breathing."
+  },
+  {
+   "id": "c",
+   "seed": 33,
+   "instruct": "Male voice, native speaker of Rioplatense Spanish from Buenos Aires, Argentina, with a natural porteño accent and melody. Around 24 years old, energetic and cheeky, telling a joke among teammates after a match, smiling voice, dynamic intonation, clear pronunciation."
+  }
+ ]
+}
