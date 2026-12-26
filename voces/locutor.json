@@ -1,62 +1,56 @@
 [
  {
-  "id": "p_07049_1",
-  "s": "07049",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 41
- },
- {
-  "id": "p_07049_2",
-  "s": "07049",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 42
- },
- {
-  "id": "p_01523_1",
-  "s": "01523",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 41
- },
- {
-  "id": "p_01523_2",
-  "s": "01523",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 42
- },
- {
-  "id": "p_00610_1",
-  "s": "00610",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 41
- },
- {
-  "id": "p_00610_2",
-  "s": "00610",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 42
- },
- {
-  "id": "p_08784_1",
+  "id": "tonto_08784_1",
   "s": "08784",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 41
+  "t": "Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Uno: levantá la cabeza. Dos: respirá, y acomodate los guantes. Tres: hablale a tu defensa. Que te escuchen. Porque el próximo remate ya viene. Y ese, todavía no entró. Guardalo para el sábado. Somos Last.",
+  "seed": 61
  },
  {
-  "id": "p_08784_2",
+  "id": "mania_01523_1",
+  "s": "01523",
+  "t": "Todo arquero tiene una manía antes del partido. Y la niega. Está el que toca los dos palos. El que les escupe a los guantes. El que entra siempre con el pie derecho. El que no los lava, si ganó. Y el que dice que no cree en nada, pero salta tres veces antes de arrancar. ¿Cuál es la tuya? Contala acá abajo. Somos Last.",
+  "seed": 61
+ },
+ {
+  "id": "prov_00610_1",
+  "s": "00610",
+  "t": "En nueve provincias, no hay arqueros. O eso parece. Contamos de dónde nos escriben. Quinta, Salta. Cuarta, Chaco. Tercera, Mendoza. Segunda, Córdoba. Y primera, Buenos Aires, con el treinta y siete por ciento. ¿Y sabés quién les gana a Córdoba y a Mendoza juntas? México. Neuquén, Jujuy, Formosa, ¿hay alguien ahí? Si falta la tuya, comentá tu provincia. Somos Last.",
+  "seed": 61
+ },
+ {
+  "id": "tonto_08784_2",
   "s": "08784",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 42
+  "t": "Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Uno: levantá la cabeza. Dos: respirá, y acomodate los guantes. Tres: hablale a tu defensa. Que te escuchen. Porque el próximo remate ya viene. Y ese, todavía no entró. Guardalo para el sábado. Somos Last.",
+  "seed": 62
  },
  {
-  "id": "p_02484_1",
-  "s": "02484",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 41
+  "id": "mania_01523_2",
+  "s": "01523",
+  "t": "Todo arquero tiene una manía antes del partido. Y la niega. Está el que toca los dos palos. El que les escupe a los guantes. El que entra siempre con el pie derecho. El que no los lava, si ganó. Y el que dice que no cree en nada, pero salta tres veces antes de arrancar. ¿Cuál es la tuya? Contala acá abajo. Somos Last.",
+  "seed": 62
  },
  {
-  "id": "p_02484_2",
-  "s": "02484",
-  "t": "Nadie banca a un arquero antes del partido. Lo bancan después, si ataja. Pero vos estás antes que los guantes, y eso no nos lo vamos a olvidar. Somos Last.",
-  "seed": 42
+  "id": "prov_00610_2",
+  "s": "00610",
+  "t": "En nueve provincias, no hay arqueros. O eso parece. Contamos de dónde nos escriben. Quinta, Salta. Cuarta, Chaco. Tercera, Mendoza. Segunda, Córdoba. Y primera, Buenos Aires, con el treinta y siete por ciento. ¿Y sabés quién les gana a Córdoba y a Mendoza juntas? México. Neuquén, Jujuy, Formosa, ¿hay alguien ahí? Si falta la tuya, comentá tu provincia. Somos Last.",
+  "seed": 62
+ },
+ {
+  "id": "tonto_08784_3",
+  "s": "08784",
+  "t": "Te acaban de hacer un gol tonto. Se te fue por abajo. Todos te miran. ¿Qué hacés en los próximos diez segundos? Uno: levantá la cabeza. Dos: respirá, y acomodate los guantes. Tres: hablale a tu defensa. Que te escuchen. Porque el próximo remate ya viene. Y ese, todavía no entró. Guardalo para el sábado. Somos Last.",
+  "seed": 63
+ },
+ {
+  "id": "mania_01523_3",
+  "s": "01523",
+  "t": "Todo arquero tiene una manía antes del partido. Y la niega. Está el que toca los dos palos. El que les escupe a los guantes. El que entra siempre con el pie derecho. El que no los lava, si ganó. Y el que dice que no cree en nada, pero salta tres veces antes de arrancar. ¿Cuál es la tuya? Contala acá abajo. Somos Last.",
+  "seed": 63
+ },
+ {
+  "id": "prov_00610_3",
+  "s": "00610",
+  "t": "En nueve provincias, no hay arqueros. O eso parece. Contamos de dónde nos escriben. Quinta, Salta. Cuarta, Chaco. Tercera, Mendoza. Segunda, Córdoba. Y primera, Buenos Aires, con el treinta y siete por ciento. ¿Y sabés quién les gana a Córdoba y a Mendoza juntas? México. Neuquén, Jujuy, Formosa, ¿hay alguien ahí? Si falta la tuya, comentá tu provincia. Somos Last.",
+  "seed": 63
  }
 ]
