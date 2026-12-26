@@ -1,0 +1,25 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+[0;93m2026-12-26 09:14:50.764098530 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.84it/s]Fetching 4 files: 100%|██████████| 4/4 [00:02<00:00,  1.84it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz tonto_08784_1 21.1 s en 196
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz mania_01523_1 17.1 s en 163
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz prov_00610_1 21.0 s en 193
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz tonto_08784_2 21.0 s en 192
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz mania_01523_2 16.4 s en 155
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz prov_00610_2 21.4 s en 199
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz tonto_08784_3 19.9 s en 185
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz mania_01523_3 16.0 s en 153
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz prov_00610_3 21.4 s en 201
