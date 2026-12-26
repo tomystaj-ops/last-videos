@@ -1,0 +1,2 @@
+voz prueba_lautaro {'processedCharactersCount': 236, 'modelId': 'inworld-tts-2'}
+voz prueba_facundo {'processedCharactersCount': 236, 'modelId': 'inworld-tts-2'}
