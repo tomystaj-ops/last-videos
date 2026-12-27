@@ -1,116 +1,230 @@
 [
  {
-  "id": "lote_92_sali",
+  "id": "n1_92_sali",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Te gritan salí. Te gritan quedate. En la misma jugada. Y los dos juegan en tu equipo. Salís, y era para quedarte. Te quedás, y era para salir. Y si la agarrás, ninguno dice nada. ¿A vos cuál te gritan más? Salí, o quedate. Comentá una sola. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Te gritan salí. Te gritan quedate. En la misma jugada. Y los dos juegan en tu equipo. [indignant, playful] Salís, y era para quedarte. Te quedás, y era para salir. [deadpan, quieter] Y si la agarrás, ninguno dice nada. [curious, warm] ¿A vos cuál te gritan más? Salí, o quedate. Comentá una sola. Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_93_niveles",
+  "id": "n2_92_sali",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Hay cuatro niveles de arquero, y se notan en el calentamiento. Uno: el que llega justo, y se pone los guantes corriendo. Dos: el que pide que le pateen despacito, y se enoja si le hacen un gol. Tres: el que trae su botella, su toalla y su cinta. Y cuatro: el que no calienta nada, y ataja todo. ¿Vos qué número sos? Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Te gritan salí. Te gritan quedate. En la misma jugada. Y los dos juegan en tu equipo. [indignant, playful] Salís, y era para quedarte. Te quedás, y era para salir. [deadpan, quieter] Y si la agarrás, ninguno dice nada. [curious, warm] ¿A vos cuál te gritan más? Salí, o quedate. Comentá una sola. Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_94_estuve",
+  "id": "n1_93_niveles",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Hay gente que te banca cuando ya ganaste. Y hay gente que te banca cuando no hay nada para mostrar. Vos llegaste cuando esto era un logo y una idea. Sin guantes, sin fotos, sin nada. Y te quedaste igual. Cuando salga el primer par, nos vamos a acordar de eso. Comentá: yo estuve. Así queda escrito. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Hay cuatro niveles de arquero, y se notan en el calentamiento. Uno: el que llega justo, y se pone los guantes corriendo. [teasing] Dos: el que pide que le pateen despacito, y se enoja si le hacen un gol. Tres: el que trae su botella, su toalla y su cinta. [impressed] Y cuatro: el que no calienta nada, y ataja todo. [curious, warm] ¿Vos qué número sos? Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_95_capitan",
+  "id": "n2_93_niveles",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Penal en contra, último minuto. Y tu capitán viene corriendo a decirte algo al oído. Capaz te dice: patea siempre a la derecha. Capaz te dice: tranquilo, vos podés. O capaz te dice: si lo atajás, la cena la pago yo. ¿Qué te gustaría que te diga? Contame acá abajo. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Hay cuatro niveles de arquero, y se notan en el calentamiento. Uno: el que llega justo, y se pone los guantes corriendo. [teasing] Dos: el que pide que le pateen despacito, y se enoja si le hacen un gol. Tres: el que trae su botella, su toalla y su cinta. [impressed] Y cuatro: el que no calienta nada, y ataja todo. [curious, warm] ¿Vos qué número sos? Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_96_mia",
+  "id": "n1_94_estuve",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Querido defensor: cuando yo grito mía, es mía. No es una sugerencia. No es para que la peines. No es para que te tires con los ojos cerrados. Es mía. Y si igual la vas a tocar, por lo menos, tocala para el otro lado. Con cariño, tu arquero. Mandáselo, él sabe. Somos Last.",
-  "vel": 1.1
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Hay gente que te banca cuando ya ganaste. Y hay gente que te banca cuando no hay nada para mostrar. [grateful, tender] Vos llegaste cuando esto era un logo y una idea. Sin guantes, sin fotos, sin nada. [voice softens, moved] Y te quedaste igual. Cuando salga el primer par, nos vamos a acordar de eso. [warm, smiling] Comentá: yo estuve. Así queda escrito. Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_97_cuatro_cero",
+  "id": "n2_94_estuve",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Tu equipo gana cuatro a cero, y vos no tocaste una pelota. Ya contaste los árboles. Ya hiciste un pocito con el botín. Ya te hiciste amigo del perro que está atrás del arco. Y en el minuto ochenta y cinco, te llega una. La única. Decime la verdad: ¿la sacás, o estabas mirando al perro? Somos Last.",
-  "vel": 1.1
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Hay gente que te banca cuando ya ganaste. Y hay gente que te banca cuando no hay nada para mostrar. [grateful, tender] Vos llegaste cuando esto era un logo y una idea. Sin guantes, sin fotos, sin nada. [voice softens, moved] Y te quedaste igual. Cuando salga el primer par, nos vamos a acordar de eso. [warm, smiling] Comentá: yo estuve. Así queda escrito. Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_98_primera",
+  "id": "n1_95_capitan",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] ¿Te acordás de tu primera atajada? No la mejor. La primera. Capaz no había ni red. Capaz la pelota estaba medio pinchada. Y seguro que nadie la filmó. Pero ese día algo te gustó, y te quedaste en el arco. ¿Cuántos años tenías? Dejame el número acá abajo. Somos Last.",
-  "vel": 1.1
+  "t": "[tense and excited, telling a story, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Penal en contra, último minuto. Y tu capitán viene corriendo a decirte algo al oído. [whispering, secretive] Capaz te dice: patea siempre a la derecha. [calm, reassuring] Capaz te dice: tranquilo, vos podés. [laughing softly] O capaz te dice: si lo atajás, la cena la pago yo. [curious, warm] ¿Qué te gustaría que te diga? Contame acá abajo. Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_99_elegi",
+  "id": "n2_95_capitan",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Tenés que elegir una, y no vale decir las dos. A: ganás cinco a cuatro, pero te hacen cuatro. B: empatás cero a cero, con el arco en cero. El delantero ya eligió. El técnico también. Falta el arquero. ¿A o B? Dejá tu letra, y bancátela. Somos Last.",
-  "vel": 1.1
+  "t": "[tense and excited, telling a story, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Penal en contra, último minuto. Y tu capitán viene corriendo a decirte algo al oído. [whispering, secretive] Capaz te dice: patea siempre a la derecha. [calm, reassuring] Capaz te dice: tranquilo, vos podés. [laughing softly] O capaz te dice: si lo atajás, la cena la pago yo. [curious, warm] ¿Qué te gustaría que te diga? Contame acá abajo. Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_100_futbol5",
+  "id": "n1_96_mia",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Reglas del fútbol cinco que todos conocen, y nadie cumple. Uno: el que la tira afuera, la va a buscar. Dos: gol y sale. Pero el que ataja nunca sale. Tres: de cerca no se patea fuerte. Y cuatro, la más importante: el arquero no paga la cancha. En tu grupo, ¿paga o no paga? Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Querido defensor: cuando yo grito mía, es mía. [mock serious] No es una sugerencia. No es para que la peines. [exasperated, funny] No es para que te tires con los ojos cerrados. [firm] Es mía. [resigned, amused] Y si igual la vas a tocar, por lo menos, tocala para el otro lado. [affectionate] Con cariño, tu arquero. Mandáselo, él sabe. Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_101_palo",
+  "id": "n2_96_mia",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] El mejor compañero del arquero no tiene número. No habla. No se queja. Nunca te gritó que salgas. Y te salvó más veces que tu defensa. Es el palo. Tratalo bien, porque un día pega ahí, y entra. Etiquetá a un arquero que le debe una cena al palo. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Querido defensor: cuando yo grito mía, es mía. [mock serious] No es una sugerencia. No es para que la peines. [exasperated, funny] No es para que te tires con los ojos cerrados. [firm] Es mía. [resigned, amused] Y si igual la vas a tocar, por lo menos, tocala para el otro lado. [affectionate] Con cariño, tu arquero. Mandáselo, él sabe. Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_102_volver",
+  "id": "n1_97_cuatro_cero",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Volver al arco después de una lesión da miedo, y casi nadie lo dice. La primera pelota la mirás distinto. Te tirás, pero a medias. Hasta que llega una que no te da tiempo a pensar. Volás. Caés, y te das cuenta de que no pensaste en nada. Ahí volviste. Mandáselo a uno que la está peleando. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Tu equipo gana cuatro a cero, y vos no tocaste una pelota. [bored, funny] Ya contaste los árboles. Ya hiciste un pocito con el botín. [tender, amused] Ya te hiciste amigo del perro que está atrás del arco. [suddenly alert, excited] Y en el minuto ochenta y cinco, te llega una. La única. [confiding, laughing softly] Decime la verdad: ¿la sacás, o estabas mirando al perro? Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_103_atajada",
+  "id": "n2_97_cuatro_cero",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Este año te hicieron goles. Muchos. Alguno, medio tonto. Y alguno, todavía te da bronca. Pero hay una que sacaste, una sola, que si cerrás los ojos, la volvés a ver. Contame esa. Queremos terminar el año leyendo atajadas, no goles. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Tu equipo gana cuatro a cero, y vos no tocaste una pelota. [bored, funny] Ya contaste los árboles. Ya hiciste un pocito con el botín. [tender, amused] Ya te hiciste amigo del perro que está atrás del arco. [suddenly alert, excited] Y en el minuto ochenta y cinco, te llega una. La única. [confiding, laughing softly] Decime la verdad: ¿la sacás, o estabas mirando al perro? Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_104_tio",
+  "id": "n1_98_primera",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Esta noche, en la mesa, alguien te va a preguntar: ¿seguís jugando? Otro te va a decir: ¿todavía de arquero? Y nunca falta el tío que dice: yo también atajaba, eh. Hasta que se arma el partido en el patio, y ahí, al arco, te mandan a vos. ¿Quién es ese tío en tu familia? Etiquetalo. Somos Last.",
-  "vel": 1.1
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] ¿Te acordás de tu primera atajada? No la mejor. La primera. [nostalgic, smiling] Capaz no había ni red. Capaz la pelota estaba medio pinchada. Y seguro que nadie la filmó. [moved, tender] Pero ese día algo te gustó, y te quedaste en el arco. [curious, warm] ¿Cuántos años tenías? Dejame el número acá abajo. Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_105_meses",
+  "id": "n2_98_primera",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Se termina el año, y tus guantes también. En marzo, perdieron el grip. En junio, se les abrió un dedo. En septiembre, renunció el velcro. Y en diciembre, vos seguís diciendo: aguantan un partido más. ¿Cuántos meses tienen los tuyos? Dejá el número, sin mentir. Somos Last.",
-  "vel": 1.1
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] ¿Te acordás de tu primera atajada? No la mejor. La primera. [nostalgic, smiling] Capaz no había ni red. Capaz la pelota estaba medio pinchada. Y seguro que nadie la filmó. [moved, tender] Pero ese día algo te gustó, y te quedaste en el arco. [curious, warm] ¿Cuántos años tenías? Dejame el número acá abajo. Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_106_brindis",
+  "id": "n1_99_elegi",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Antes de brindar, un segundo. Hace muy poquito, a esta marca no la conocía nadie. Hoy nos escriben arqueros de Salta, de Córdoba, de Mendoza. Todavía no tenemos el guante en la mano, pero ya tenemos con quién brindar. Así que esta copa va por vos, que te paraste en el arco cuando nadie quería. ¿Y vos, por quién brindás? Feliz año. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Tenés que elegir una, y no vale decir las dos. [building tension] A: ganás cinco a cuatro, pero te hacen cuatro. B: empatás cero a cero, con el arco en cero. El delantero ya eligió. El técnico también. [playful challenge] Falta el arquero. ¿A o B? Dejá tu letra, y bancátela. Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_107_deseo",
+  "id": "n2_99_elegi",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Arranca el año, y te cumplen un solo deseo en el arco. Uno: atajar un penal en el último minuto. Dos: que no te hagan ningún gol tonto. Tres: volar una vez, y que alguien lo filme. O cuatro: que tu defensa marque. Tranquilo, dijimos deseo, no milagro. ¿Cuál pedís? Dejá el número. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Tenés que elegir una, y no vale decir las dos. [building tension] A: ganás cinco a cuatro, pero te hacen cuatro. B: empatás cero a cero, con el arco en cero. El delantero ya eligió. El técnico también. [playful challenge] Falta el arquero. ¿A o B? Dejá tu letra, y bancátela. Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_108_ojotas",
+  "id": "n1_100_futbol5",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Hoy, en algún patio, el arco son dos ojotas. Y hay uno que ataja en patas, sin guantes, y con la panza llena. Va a volar igual. Va a romper una maceta. Y cuando le hagan un gol, va a decir: pasó por arriba. En un arco que no tiene travesaño. Mandáselo a ese arquero. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Reglas del fútbol cinco que todos conocen, y nadie cumple. Uno: el que la tira afuera, la va a buscar. [teasing, resigned] Dos: gol y sale. Pero el que ataja nunca sale. Tres: de cerca no se patea fuerte. [slow, dramatic] Y cuatro, la más importante: [proud, laughing] el arquero no paga la cancha. [curious] En tu grupo, ¿paga o no paga? Somos Last.",
+  "vel": 1.03
  },
  {
-  "id": "lote_109_centro",
+  "id": "n2_100_futbol5",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Te van a tirar un centro. Antes de que salga, hacé tres cosas. Uno: fijate quién está solo. Dos: avisale a tu defensa, con nombre. Tres: parate medio de costado, así podés ir para adelante o para atrás. Y si salís, salí gritando mía. Lo que no sirve, es quedarse a mitad de camino. Guardalo para el próximo partido. Somos Last.",
-  "vel": 1.1
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Reglas del fútbol cinco que todos conocen, y nadie cumple. Uno: el que la tira afuera, la va a buscar. [teasing, resigned] Dos: gol y sale. Pero el que ataja nunca sale. Tres: de cerca no se patea fuerte. [slow, dramatic] Y cuatro, la más importante: [proud, laughing] el arquero no paga la cancha. [curious] En tu grupo, ¿paga o no paga? Somos Last.",
+  "vel": 1.0
  },
  {
-  "id": "lote_110_estoy",
+  "id": "n1_101_palo",
   "v": "Lautaro",
-  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Este año queremos hacer algo difícil. Un guante de una marca argentina, pensado con los arqueros que nos escriben. Puede tardar más de lo que nos gustaría. Pero no vamos a sacar uno que nosotros no usaríamos. Vas a ver lo que sale bien, y lo que sale mal. Si querés estar desde el principio, comentá: estoy. Somos Last.",
-  "vel": 1.1
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] El mejor compañero del arquero no tiene número. No habla. No se queja. Nunca te gritó que salgas. [amused] Y te salvó más veces que tu defensa. [proud, tender] Es el palo. [warning, half joking] Tratalo bien, porque un día pega ahí, y entra. [laughing softly] Etiquetá a un arquero que le debe una cena al palo. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_101_palo",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] El mejor compañero del arquero no tiene número. No habla. No se queja. Nunca te gritó que salgas. [amused] Y te salvó más veces que tu defensa. [proud, tender] Es el palo. [warning, half joking] Tratalo bien, porque un día pega ahí, y entra. [laughing softly] Etiquetá a un arquero que le debe una cena al palo. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_102_volver",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Volver al arco después de una lesión da miedo, y casi nadie lo dice. [quiet, vulnerable] La primera pelota la mirás distinto. Te tirás, pero a medias. [faster, breathless] Hasta que llega una que no te da tiempo a pensar. [excited] Volás. [relieved, smiling] Caés, y te das cuenta de que no pensaste en nada. [moved, proud] Ahí volviste. [warm] Mandáselo a uno que la está peleando. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_102_volver",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Volver al arco después de una lesión da miedo, y casi nadie lo dice. [quiet, vulnerable] La primera pelota la mirás distinto. Te tirás, pero a medias. [faster, breathless] Hasta que llega una que no te da tiempo a pensar. [excited] Volás. [relieved, smiling] Caés, y te das cuenta de que no pensaste en nada. [moved, proud] Ahí volviste. [warm] Mandáselo a uno que la está peleando. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_103_atajada",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] [resigned, amused] Este año te hicieron goles. Muchos. Alguno, medio tonto. Y alguno, todavía te da bronca. [hopeful, tender] Pero hay una que sacaste, una sola, que si cerrás los ojos, la volvés a ver. [warm, curious] Contame esa. Queremos terminar el año leyendo atajadas, no goles. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_103_atajada",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] [resigned, amused] Este año te hicieron goles. Muchos. Alguno, medio tonto. Y alguno, todavía te da bronca. [hopeful, tender] Pero hay una que sacaste, una sola, que si cerrás los ojos, la volvés a ver. [warm, curious] Contame esa. Queremos terminar el año leyendo atajadas, no goles. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_104_tio",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Esta noche, en la mesa, alguien te va a preguntar: [imitating a curious aunt] ¿seguís jugando? Otro te va a decir: ¿todavía de arquero? [imitating a proud uncle] Y nunca falta el tío que dice: yo también atajaba, eh. [excited] Hasta que se arma el partido en el patio, [laughing softly] y ahí, al arco, te mandan a vos. ¿Quién es ese tío en tu familia? Etiquetalo. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_104_tio",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Esta noche, en la mesa, alguien te va a preguntar: [imitating a curious aunt] ¿seguís jugando? Otro te va a decir: ¿todavía de arquero? [imitating a proud uncle] Y nunca falta el tío que dice: yo también atajaba, eh. [excited] Hasta que se arma el partido en el patio, [laughing softly] y ahí, al arco, te mandan a vos. ¿Quién es ese tío en tu familia? Etiquetalo. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_105_meses",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Se termina el año, y tus guantes también. [mock sad] En marzo, perdieron el grip. En junio, se les abrió un dedo. En septiembre, renunció el velcro. [stubborn, funny] Y en diciembre, vos seguís diciendo: aguantan un partido más. [curious] ¿Cuántos meses tienen los tuyos? [teasing] Dejá el número, sin mentir. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_105_meses",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Se termina el año, y tus guantes también. [mock sad] En marzo, perdieron el grip. En junio, se les abrió un dedo. En septiembre, renunció el velcro. [stubborn, funny] Y en diciembre, vos seguís diciendo: aguantan un partido más. [curious] ¿Cuántos meses tienen los tuyos? [teasing] Dejá el número, sin mentir. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_106_brindis",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Antes de brindar, un segundo. Hace muy poquito, a esta marca no la conocía nadie. [proud, moved] Hoy nos escriben arqueros de Salta, de Córdoba, de Mendoza. Todavía no tenemos el guante en la mano, [smiling, tender] pero ya tenemos con quién brindar. [deeply grateful] Así que esta copa va por vos, que te paraste en el arco cuando nadie quería. [soft, warm] ¿Y vos, por quién brindás? Feliz año. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_106_brindis",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Antes de brindar, un segundo. Hace muy poquito, a esta marca no la conocía nadie. [proud, moved] Hoy nos escriben arqueros de Salta, de Córdoba, de Mendoza. Todavía no tenemos el guante en la mano, [smiling, tender] pero ya tenemos con quién brindar. [deeply grateful] Así que esta copa va por vos, que te paraste en el arco cuando nadie quería. [soft, warm] ¿Y vos, por quién brindás? Feliz año. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_107_deseo",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Arranca el año, y te cumplen un solo deseo en el arco. [dreaming, excited] Uno: atajar un penal en el último minuto. Dos: que no te hagan ningún gol tonto. Tres: volar una vez, y que alguien lo filme. [laughing] O cuatro: que tu defensa marque. [joking] Tranquilo, dijimos deseo, no milagro. [curious] ¿Cuál pedís? Dejá el número. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_107_deseo",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Arranca el año, y te cumplen un solo deseo en el arco. [dreaming, excited] Uno: atajar un penal en el último minuto. Dos: que no te hagan ningún gol tonto. Tres: volar una vez, y que alguien lo filme. [laughing] O cuatro: que tu defensa marque. [joking] Tranquilo, dijimos deseo, no milagro. [curious] ¿Cuál pedís? Dejá el número. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_108_ojotas",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Hoy, en algún patio, el arco son dos ojotas. Y hay uno que ataja en patas, sin guantes, y con la panza llena. [proud, funny] Va a volar igual. Va a romper una maceta. [imitating someone convinced] Y cuando le hagan un gol, va a decir: pasó por arriba. [laughing softly] En un arco que no tiene travesaño. [affectionate] Mandáselo a ese arquero. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_108_ojotas",
+  "v": "Lautaro",
+  "t": "[amused and lively, smiling while talking, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Hoy, en algún patio, el arco son dos ojotas. Y hay uno que ataja en patas, sin guantes, y con la panza llena. [proud, funny] Va a volar igual. Va a romper una maceta. [imitating someone convinced] Y cuando le hagan un gol, va a decir: pasó por arriba. [laughing softly] En un arco que no tiene travesaño. [affectionate] Mandáselo a ese arquero. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_109_centro",
+  "v": "Lautaro",
+  "t": "[confident, encouraging, like an older teammate giving advice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Te van a tirar un centro. Antes de que salga, hacé tres cosas. Uno: fijate quién está solo. Dos: avisale a tu defensa, con nombre. Tres: parate medio de costado, así podés ir para adelante o para atrás. [energetic] Y si salís, salí gritando mía. [serious, warm] Lo que no sirve, es quedarse a mitad de camino. Guardalo para el próximo partido. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_109_centro",
+  "v": "Lautaro",
+  "t": "[confident, encouraging, like an older teammate giving advice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Te van a tirar un centro. Antes de que salga, hacé tres cosas. Uno: fijate quién está solo. Dos: avisale a tu defensa, con nombre. Tres: parate medio de costado, así podés ir para adelante o para atrás. [energetic] Y si salís, salí gritando mía. [serious, warm] Lo que no sirve, es quedarse a mitad de camino. Guardalo para el próximo partido. Somos Last.",
+  "vel": 1.0
+ },
+ {
+  "id": "n1_110_estoy",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Este año queremos hacer algo difícil. [proud, hopeful] Un guante de una marca argentina, pensado con los arqueros que nos escriben. [honest] Puede tardar más de lo que nos gustaría. [firm, sincere] Pero no vamos a sacar uno que nosotros no usaríamos. Vas a ver lo que sale bien, y lo que sale mal. [warm, inviting] Si querés estar desde el principio, comentá: estoy. Somos Last.",
+  "vel": 1.03
+ },
+ {
+  "id": "n2_110_estoy",
+  "v": "Lautaro",
+  "t": "[warm, intimate, moved, a bit slower, low voice, natural Buenos Aires Spanish, like a real person talking to a friend, never like an announcer, fluid, with real emotion] Este año queremos hacer algo difícil. [proud, hopeful] Un guante de una marca argentina, pensado con los arqueros que nos escriben. [honest] Puede tardar más de lo que nos gustaría. [firm, sincere] Pero no vamos a sacar uno que nosotros no usaríamos. Vas a ver lo que sale bien, y lo que sale mal. [warm, inviting] Si querés estar desde el principio, comentá: estoy. Somos Last.",
+  "vel": 1.0
  }
 ]
