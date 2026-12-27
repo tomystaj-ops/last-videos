@@ -1,20 +1,116 @@
 [
  {
-  "id": "creador_1",
+  "id": "lote_92_sali",
   "v": "Lautaro",
-  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, lively and playful at the start] Buscamos a alguien que les dé una paliza a nuestros guantes. Barro. Sintético. Lluvia. Y sin cuidarlos nada. Cuando estén listos, vamos a elegir creadores argentinos, y les mandamos un par. Tenés que ser arquero, y pasar los cinco mil seguidores. Y grabar bien: buena luz, buen audio, ideas tuyas. Nada de videos filmados con una papa. ¿Sos vos? Mandanos la palabra creador, y contanos qué hacés en tus redes. Somos Last.",
-  "vel": 1.08
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Te gritan salí. Te gritan quedate. En la misma jugada. Y los dos juegan en tu equipo. Salís, y era para quedarte. Te quedás, y era para salir. Y si la agarrás, ninguno dice nada. ¿A vos cuál te gritan más? Salí, o quedate. Comentá una sola. Somos Last.",
+  "vel": 1.1
  },
  {
-  "id": "creador_2",
+  "id": "lote_93_niveles",
   "v": "Lautaro",
-  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, lively and playful at the start] Buscamos a alguien que les dé una paliza a nuestros guantes. Barro. Sintético. Lluvia. Y sin cuidarlos nada. Cuando estén listos, vamos a elegir creadores argentinos, y les mandamos un par. Tenés que ser arquero, y pasar los cinco mil seguidores. Y grabar bien: buena luz, buen audio, ideas tuyas. Nada de videos filmados con una papa. ¿Sos vos? Mandanos la palabra creador, y contanos qué hacés en tus redes. Somos Last.",
-  "vel": 1.12
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Hay cuatro niveles de arquero, y se notan en el calentamiento. Uno: el que llega justo, y se pone los guantes corriendo. Dos: el que pide que le pateen despacito, y se enoja si le hacen un gol. Tres: el que trae su botella, su toalla y su cinta. Y cuatro: el que no calienta nada, y ataja todo. ¿Vos qué número sos? Somos Last.",
+  "vel": 1.1
  },
  {
-  "id": "creador_3",
+  "id": "lote_94_estuve",
   "v": "Lautaro",
-  "t": "[speak in a deep, warm, confident voice with a smooth, flowing pace, lively and playful at the start] Buscamos a alguien que les dé una paliza a nuestros guantes. Barro. Sintético. Lluvia. Y sin cuidarlos nada. Cuando estén listos, vamos a elegir creadores argentinos, y les mandamos un par. Tenés que ser arquero, y pasar los cinco mil seguidores. Y grabar bien: buena luz, buen audio, ideas tuyas. Nada de videos filmados con una papa. ¿Sos vos? Mandanos la palabra creador, y contanos qué hacés en tus redes. Somos Last.",
-  "vel": 1.08
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Hay gente que te banca cuando ya ganaste. Y hay gente que te banca cuando no hay nada para mostrar. Vos llegaste cuando esto era un logo y una idea. Sin guantes, sin fotos, sin nada. Y te quedaste igual. Cuando salga el primer par, nos vamos a acordar de eso. Comentá: yo estuve. Así queda escrito. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_95_capitan",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Penal en contra, último minuto. Y tu capitán viene corriendo a decirte algo al oído. Capaz te dice: patea siempre a la derecha. Capaz te dice: tranquilo, vos podés. O capaz te dice: si lo atajás, la cena la pago yo. ¿Qué te gustaría que te diga? Contame acá abajo. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_96_mia",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Querido defensor: cuando yo grito mía, es mía. No es una sugerencia. No es para que la peines. No es para que te tires con los ojos cerrados. Es mía. Y si igual la vas a tocar, por lo menos, tocala para el otro lado. Con cariño, tu arquero. Mandáselo, él sabe. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_97_cuatro_cero",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Tu equipo gana cuatro a cero, y vos no tocaste una pelota. Ya contaste los árboles. Ya hiciste un pocito con el botín. Ya te hiciste amigo del perro que está atrás del arco. Y en el minuto ochenta y cinco, te llega una. La única. Decime la verdad: ¿la sacás, o estabas mirando al perro? Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_98_primera",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] ¿Te acordás de tu primera atajada? No la mejor. La primera. Capaz no había ni red. Capaz la pelota estaba medio pinchada. Y seguro que nadie la filmó. Pero ese día algo te gustó, y te quedaste en el arco. ¿Cuántos años tenías? Dejame el número acá abajo. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_99_elegi",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Tenés que elegir una, y no vale decir las dos. A: ganás cinco a cuatro, pero te hacen cuatro. B: empatás cero a cero, con el arco en cero. El delantero ya eligió. El técnico también. Falta el arquero. ¿A o B? Dejá tu letra, y bancátela. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_100_futbol5",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Reglas del fútbol cinco que todos conocen, y nadie cumple. Uno: el que la tira afuera, la va a buscar. Dos: gol y sale. Pero el que ataja nunca sale. Tres: de cerca no se patea fuerte. Y cuatro, la más importante: el arquero no paga la cancha. En tu grupo, ¿paga o no paga? Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_101_palo",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] El mejor compañero del arquero no tiene número. No habla. No se queja. Nunca te gritó que salgas. Y te salvó más veces que tu defensa. Es el palo. Tratalo bien, porque un día pega ahí, y entra. Etiquetá a un arquero que le debe una cena al palo. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_102_volver",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Volver al arco después de una lesión da miedo, y casi nadie lo dice. La primera pelota la mirás distinto. Te tirás, pero a medias. Hasta que llega una que no te da tiempo a pensar. Volás. Caés, y te das cuenta de que no pensaste en nada. Ahí volviste. Mandáselo a uno que la está peleando. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_103_atajada",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Este año te hicieron goles. Muchos. Alguno, medio tonto. Y alguno, todavía te da bronca. Pero hay una que sacaste, una sola, que si cerrás los ojos, la volvés a ver. Contame esa. Queremos terminar el año leyendo atajadas, no goles. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_104_tio",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Esta noche, en la mesa, alguien te va a preguntar: ¿seguís jugando? Otro te va a decir: ¿todavía de arquero? Y nunca falta el tío que dice: yo también atajaba, eh. Hasta que se arma el partido en el patio, y ahí, al arco, te mandan a vos. ¿Quién es ese tío en tu familia? Etiquetalo. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_105_meses",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Se termina el año, y tus guantes también. En marzo, perdieron el grip. En junio, se les abrió un dedo. En septiembre, renunció el velcro. Y en diciembre, vos seguís diciendo: aguantan un partido más. ¿Cuántos meses tienen los tuyos? Dejá el número, sin mentir. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_106_brindis",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Antes de brindar, un segundo. Hace muy poquito, a esta marca no la conocía nadie. Hoy nos escriben arqueros de Salta, de Córdoba, de Mendoza. Todavía no tenemos el guante en la mano, pero ya tenemos con quién brindar. Así que esta copa va por vos, que te paraste en el arco cuando nadie quería. ¿Y vos, por quién brindás? Feliz año. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_107_deseo",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Arranca el año, y te cumplen un solo deseo en el arco. Uno: atajar un penal en el último minuto. Dos: que no te hagan ningún gol tonto. Tres: volar una vez, y que alguien lo filme. O cuatro: que tu defensa marque. Tranquilo, dijimos deseo, no milagro. ¿Cuál pedís? Dejá el número. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_108_ojotas",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Hoy, en algún patio, el arco son dos ojotas. Y hay uno que ataja en patas, sin guantes, y con la panza llena. Va a volar igual. Va a romper una maceta. Y cuando le hagan un gol, va a decir: pasó por arriba. En un arco que no tiene travesaño. Mandáselo a ese arquero. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_109_centro",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Te van a tirar un centro. Antes de que salga, hacé tres cosas. Uno: fijate quién está solo. Dos: avisale a tu defensa, con nombre. Tres: parate medio de costado, así podés ir para adelante o para atrás. Y si salís, salí gritando mía. Lo que no sirve, es quedarse a mitad de camino. Guardalo para el próximo partido. Somos Last.",
+  "vel": 1.1
+ },
+ {
+  "id": "lote_110_estoy",
+  "v": "Lautaro",
+  "t": "[speak like a young man from Buenos Aires telling a story to a friend: warm, deep, relaxed voice, fluid and connected, quick lively start, no long pauses between sentences] Este año queremos hacer algo difícil. Un guante de una marca argentina, pensado con los arqueros que nos escriben. Puede tardar más de lo que nos gustaría. Pero no vamos a sacar uno que nosotros no usaríamos. Vas a ver lo que sale bien, y lo que sale mal. Si querés estar desde el principio, comentá: estoy. Somos Last.",
+  "vel": 1.1
  }
 ]
