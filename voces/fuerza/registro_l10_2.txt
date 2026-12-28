@@ -1,0 +1,10 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+[0;93m2026-12-28 20:39:46.169733449 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  5.71it/s]Fetching 4 files:  50%|█████     | 2/4 [00:00<00:00, 11.41it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.24s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.24s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz n3_tu_viejo_a 11.0 s en 118
+tiempos n3_tu_viejo_a.wav Tu viejo nunca te dijo que atajaste bien, te dijo salí más rápido, te dijo no te quedes en la línea, pero estuvo en todos los partidos, atrás del arco con frío, esa era su forma de decírtelo, mandáselo a tu viejo.
