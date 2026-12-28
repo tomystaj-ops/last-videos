@@ -1,0 +1,19 @@
+name: Tiempos de las voces
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: tiempos, cancel-in-progress: false}
+jobs:
+  tiempos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          pip install -q faster-whisper librosa soundfile
+          python -u voces/tiempos.py 2>&1 | tee /tmp/tiempos.txt
+      - run: |
+          git config user.name voz; git config user.email voz@users.noreply.github.com
+          git add voces/fuerza/*.json; git commit -qm "Tiempos de las voces" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done
