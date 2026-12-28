@@ -392,5 +392,50 @@
   "temp": 0.95,
   "lote": 9,
   "t": "Antes de cada partido, hay un segundo. Te atás los botines. Te ponés los guantes. Y te quedás solo, mirando el arco. Nadie sabe lo que pasa en ese segundo. Ahí decidís, que hoy no te hacen un gol. Mandáselo al arquero que tiene ese segundo."
+ },
+ {
+  "id": "n1_foto_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 300,
+  "temp": 0.95,
+  "lote": 10,
+  "t": "Al nueve le piden una foto. Al diez, la camiseta. Al capitán, que levante la copa. Y al arquero, que la próxima la saque. Pero sin la atajada del último minuto, no había foto para nadie. Mandáselo a un arquero que nunca salió en la foto."
+ },
+ {
+  "id": "n2_ese_gol_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 311,
+  "temp": 0.95,
+  "lote": 10,
+  "t": "Hay un gol que no se olvida. Lo ves cuando cerrás los ojos. Te acordás del palo, del viento, de quién pateó. Pasaron años, y todavía pensás que llegabas. Etiquetá al arquero que todavía no superó ese gol."
+ },
+ {
+  "id": "n3_tu_viejo_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 322,
+  "temp": 0.95,
+  "lote": 10,
+  "t": "Tu viejo nunca te dijo que atajaste bien. Te dijo: salí más rápido. Te dijo: no te quedes en la línea. Pero estuvo en todos los partidos, atrás del arco, con frío. Esa era su forma de decírtelo. Mandáselo a tu viejo."
+ },
+ {
+  "id": "n4_sin_querer_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 333,
+  "temp": 0.95,
+  "lote": 10,
+  "t": "Nadie quería ir al arco. Vos tampoco. Te mandaron porque eras el más chico. O el más alto. O el que llegó último. Y un día, sin que nadie se diera cuenta, el arco pasó a ser tuyo. Mandáselo al que terminó en el arco sin querer."
+ },
+ {
+  "id": "n5_tres_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 344,
+  "temp": 0.95,
+  "lote": 10,
+  "t": "Cuando ganan, abrazan al que hizo el gol. Cuando pierden, miran al arquero. Nadie se acuerda de las tres que sacaste antes. Vos sí. Y con eso alcanza. Mandáselo a un arquero que sacó tres y nadie se acuerda."
  }
 ]
