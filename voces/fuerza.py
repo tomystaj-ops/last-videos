@@ -50,7 +50,7 @@ try:
     for f in [f'{O}/{v["id"]}.wav' for v in P if os.path.exists(f'{O}/{v["id"]}.wav')]:
         j=f[:-4]+'.json'
         if os.path.basename(f).startswith('ref_') or os.path.exists(j):continue
-        segs,_=wm.transcribe(f,language='es',word_timestamps=True,vad_filter=False)
+        segs,_=wm.transcribe(librosa.load(f,sr=16000)[0],language='es',word_timestamps=True,vad_filter=False)
         pal=[{'w':x.word.strip(),'a':round(x.start,3),'b':round(x.end,3)} for s in segs for x in s.words]
         json.dump(pal,open(j,'w',encoding='utf8'),ensure_ascii=False);print('tiempos',os.path.basename(f),' '.join(p['w'] for p in pal),flush=True)
 except Exception as e:print('fallo transcripcion',e,flush=True)

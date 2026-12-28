@@ -266,5 +266,23 @@
   "modo": "porteno",
   "lote": 2,
   "t": "Cinco defensores, que todo arquero tuvo. Uno: el que te la toca para atrás, sin mirar. Dos: el que grita ¡tuya!, y era de él. Tres: el que se da vuelta, cuando patean. Cuatro: el que mira el rebote, como si fuera la tele. Y cinco: el que la mete en contra, y encima te mira a vos. ¿Cuál te tocó? Etiquetalo acá abajo."
+ },
+ {
+  "id": "r14_colab_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 72,
+  "temp": 0.95,
+  "lote": 3,
+  "t": "Estamos buscando con quién colaborar. Y queremos que lo decidan ustedes. ¿Un arquero que admirás? ¿Un creador de contenido que te hace reír? ¿O el arquero de tu barrio, que nadie conoce? Etiquetalo acá abajo. Leemos todos los comentarios."
+ },
+ {
+  "id": "r14_colab_b",
+  "s": "01523",
+  "k": 0,
+  "seed": 74,
+  "temp": 0.95,
+  "lote": 3,
+  "t": "Estamos buscando con quién colaborar. Y queremos que lo decidan ustedes. ¿Un arquero que admirás? ¿Un creador de contenido que te hace reír? ¿O el arquero de tu barrio, que nadie conoce? Etiquetalo acá abajo. Leemos todos los comentarios."
  }
 ]
