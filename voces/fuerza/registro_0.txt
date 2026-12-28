@@ -3,8 +3,8 @@
 Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
 ********
  
-[0;93m2026-12-28 06:44:34.084000489 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  6.84it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.18s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.18s/it]
+[0;93m2026-12-28 06:56:45.355247343 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.56it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.11s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.11s/it]
 Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
-voz r16_colab2_a 12.1 s en 92
-tiempos r16_colab2_a.wav Estamos buscando con quién colaborar y queremos que lo decidan ustedes. Un arquero profesional que admiras o un creador de contenido de fútbol que miras todos los días. Etiqueta lo acá abajo. Lemos todos los comentarios.
+voz r17_colab3_a 10.9 s en 75
+tiempos r17_colab3_a.wav ¿Qué arquero tendría que usar Last? Estamos buscando con quién colaborar y lo deciden ustedes. Un arquero profesional que admiras o un creador de fútbol que miras todos los días. Etiquetálo acá abajo. Leemos todos.
