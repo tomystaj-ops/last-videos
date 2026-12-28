@@ -1,0 +1,50 @@
+[
+ {
+  "id": "r1_ultimo_a",
+  "s": "01523",
+  "k": 0,
+  "seed": 71,
+  "temp": 0.95,
+  "t": "Te elegían último. Todos los sábados. Hasta que un día, faltó el arquero. Y el dueño de la pelota dijo: ¡andá vos! Primera pelota: en la cara. Segunda: la sacaste con la punta de los dedos. Y a la tercera, ya nadie se reía. Ese día, no te eligieron ellos. Te eligió el arco. Mandáselo al que elegían último."
+ },
+ {
+  "id": "r1_ultimo_b",
+  "s": "01523",
+  "k": 1,
+  "seed": 72,
+  "temp": 0.95,
+  "t": "Te elegían último. Todos los sábados. Hasta que un día, faltó el arquero. Y el dueño de la pelota dijo: ¡andá vos! Primera pelota: en la cara. Segunda: la sacaste con la punta de los dedos. Y a la tercera, ya nadie se reía. Ese día, no te eligieron ellos. Te eligió el arco. Mandáselo al que elegían último."
+ },
+ {
+  "id": "r2_te_mandaron_a",
+  "s": "01523",
+  "k": 0,
+  "seed": 71,
+  "temp": 0.95,
+  "t": "Si alguien te mandó este video, piensa que sos el mejor arquero que conoce. Porque fuiste al arco, cuando nadie quería. Porque te comiste pelotazos, y no te quejaste nunca. Porque te hicieron un gol, y levantaste la cabeza. Y porque el sábado, vas a volver. Ahora te toca a vos. Mandáselo a otro arquero, que se lo merezca."
+ },
+ {
+  "id": "r2_te_mandaron_b",
+  "s": "01523",
+  "k": 1,
+  "seed": 72,
+  "temp": 0.95,
+  "t": "Si alguien te mandó este video, piensa que sos el mejor arquero que conoce. Porque fuiste al arco, cuando nadie quería. Porque te comiste pelotazos, y no te quejaste nunca. Porque te hicieron un gol, y levantaste la cabeza. Y porque el sábado, vas a volver. Ahora te toca a vos. Mandáselo a otro arquero, que se lo merezca."
+ },
+ {
+  "id": "r3_defensores_a",
+  "s": "01523",
+  "k": 0,
+  "seed": 71,
+  "temp": 0.95,
+  "t": "Cinco defensores, que todo arquero tuvo. Uno: el que te la toca para atrás, sin mirar. Dos: el que grita ¡tuya!, y era de él. Tres: el que se da vuelta, cuando patean. Cuatro: el que mira el rebote, como si fuera la tele. Y cinco: el que la mete en contra, y encima te mira a vos. ¿Cuál te tocó? Etiquetalo acá abajo."
+ },
+ {
+  "id": "r3_defensores_b",
+  "s": "01523",
+  "k": 1,
+  "seed": 72,
+  "temp": 0.95,
+  "t": "Cinco defensores, que todo arquero tuvo. Uno: el que te la toca para atrás, sin mirar. Dos: el que grita ¡tuya!, y era de él. Tres: el que se da vuelta, cuando patean. Cuatro: el que mira el rebote, como si fuera la tele. Y cinco: el que la mete en contra, y encima te mira a vos. ¿Cuál te tocó? Etiquetalo acá abajo."
+ }
+]
