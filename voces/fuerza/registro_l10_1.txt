@@ -1,0 +1,10 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+[0;93m2026-12-28 20:38:29.859212167 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.51it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.32it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.32it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz n2_ese_gol_a 10.2 s en 109
+tiempos n2_ese_gol_a.wav Hay un gol que no se olvida, lo ves cuando cerras los ojos, te acordás del palo, del viento, de quién pateó, pasaron años y todavía pensás que llegabas. Etiqueta al arquero que todavía no superó ese gol.
