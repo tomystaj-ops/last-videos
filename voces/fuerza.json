@@ -286,15 +286,6 @@
   "t": "Estamos buscando con quién colaborar. Y queremos que lo decidan ustedes. ¿Un arquero que admirás? ¿Un creador de contenido que te hace reír? ¿O el arquero de tu barrio, que nadie conoce? Etiquetalo acá abajo. Leemos todos los comentarios."
  },
  {
-  "id": "r10_tipos_gol_c",
-  "s": "01523",
-  "k": 0,
-  "seed": 75,
-  "temp": 0.95,
-  "lote": 4,
-  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, y pide el médico. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas."
- },
- {
   "id": "r10_tipos_gol_d",
   "s": "01523",
   "k": 1,
@@ -302,24 +293,6 @@
   "temp": 0.95,
   "lote": 4,
   "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, y pide el médico. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas."
- },
- {
-  "id": "r15_temporada_a",
-  "s": "01523",
-  "k": 1,
-  "seed": 72,
-  "temp": 0.95,
-  "lote": 5,
-  "t": "Este año te van a hacer goles. Muchos. Y está bien. Porque cada uno, te va a enseñar dónde pararte. Vas a entrenar con frío. Con calor. Solo, cuando nadie mira. Y un día, en el minuto noventa, ¡la vas a sacar! Este año es tuyo, arquero. ¿Estás listo? Mandáselo al que arranca la temporada con todo."
- },
- {
-  "id": "r15_temporada_b",
-  "s": "01523",
-  "k": 0,
-  "seed": 77,
-  "temp": 0.95,
-  "lote": 5,
-  "t": "Este año te van a hacer goles. Muchos. Y está bien. Porque cada uno, te va a enseñar dónde pararte. Vas a entrenar con frío. Con calor. Solo, cuando nadie mira. Y un día, en el minuto noventa, ¡la vas a sacar! Este año es tuyo, arquero. ¿Estás listo? Mandáselo al que arranca la temporada con todo."
  },
  {
   "id": "r16_colab2_a",
@@ -349,12 +322,39 @@
   "t": "¿Qué arquero tendría que usar LAST? Estamos buscando con quién colaborar, y lo deciden ustedes. Un arquero profesional que admirás. O un creador de fútbol que mirás todos los días. Etiquetalo acá abajo. Leemos todos."
  },
  {
+  "id": "r15_temporada_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 72,
+  "temp": 0.95,
+  "lote": 8,
+  "t": "Este año te van a hacer goles. Muchos. Y está bien. Porque cada uno, te va a enseñar dónde pararte. Vas a entrenar con frío. Con calor. Solo, cuando nadie mira. Y un día, en el minuto noventa, ¡la vas a sacar! Este año es tuyo, arquero. ¿Estás listo? Mandáselo al que arranca la temporada con todo."
+ },
+ {
+  "id": "r10_tipos_gol_c",
+  "s": "01523",
+  "k": 0,
+  "seed": 75,
+  "temp": 0.95,
+  "lote": 8,
+  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, y pide el médico. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas."
+ },
+ {
   "id": "r17_colab3_b",
   "s": "01523",
   "k": 0,
   "seed": 93,
   "temp": 0.9,
-  "lote": 7,
+  "lote": 8,
   "t": "¿Qué arquero tendría que usar LAST? Estamos buscando con quién colaborar, y lo deciden ustedes. Un arquero profesional que admirás. O un creador de fútbol que mirás todos los días. Etiquetalo acá abajo. Leemos todos."
+ },
+ {
+  "id": "r15_temporada_b",
+  "s": "01523",
+  "k": 0,
+  "seed": 77,
+  "temp": 0.95,
+  "lote": 8,
+  "t": "Este año te van a hacer goles. Muchos. Y está bien. Porque cada uno, te va a enseñar dónde pararte. Vas a entrenar con frío. Con calor. Solo, cuando nadie mira. Y un día, en el minuto noventa, ¡la vas a sacar! Este año es tuyo, arquero. ¿Estás listo? Mandáselo al que arranca la temporada con todo."
  }
 ]
