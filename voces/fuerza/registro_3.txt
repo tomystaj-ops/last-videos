@@ -1,0 +1,16 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+[0;93m2026-12-28 05:45:34.977050935 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  8.24it/s]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.33s/it]Fetching 4 files: 100%|██████████| 4/4 [00:05<00:00,  1.33s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz r5_hermano_b 15.3 s en 89
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz r8_frases_b 13.5 s en 79
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz r11_pared_b 16.1 s en 92
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz r2_te_mandaron_c 16.2 s en 96
+fallo transcripcion open() got an unexpected keyword argument 'metadata_errors'
