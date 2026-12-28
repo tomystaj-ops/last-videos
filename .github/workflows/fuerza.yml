@@ -4,11 +4,14 @@ on:
     paths: ['voces/fuerza.json']
   workflow_dispatch:
 permissions: {contents: write}
-concurrency: {group: fuerza, cancel-in-progress: false}
 jobs:
   voz:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {parte: [0, 1, 2, 3, 4, 5]}
+    env: {LOTE: '2', PARTE: '${{ matrix.parte }}', PARTES: '6'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -23,8 +26,9 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile librosa faster-whisper
           mkdir -p voces/fuerza; set -o pipefail
-          python -u voces/fuerza.py 2>&1 | tee voces/fuerza/registro.txt
+          python -u voces/fuerza.py 2>&1 | tee voces/fuerza/registro_${{ matrix.parte }}.txt
       - if: always()
         run: |
           git config user.name voz; git config user.email voz@users.noreply.github.com
-          git add voces/fuerza; git commit -qm "Voces con fuerza"; git pull -q --rebase; git push -q
+          git add voces/fuerza; git commit -qm "Voces con fuerza ${{ matrix.parte }}" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 20 + 5)); done

@@ -53,15 +53,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Último minuto. Penal en contra. Van uno a uno, y todos te miran a vos. El nueve acomoda la pelota. Te sonríe. Vos no. Elegís un palo, y esperás. Patea... ¡y la sacás! Nadie se va a acordar de los noventa minutos. Se van a acordar de esto. Etiquetá al que te atajó un penal así."
+  "t": "Último minuto. Penal en contra. Van uno a uno, y todos te miran a vos. El nueve acomoda la pelota. Te sonríe. Vos no. Elegís un palo, y esperás. Patea... ¡y la sacás! Nadie se va a acordar de los noventa minutos. Se van a acordar de esto. Etiquetá al que te atajó un penal así.",
+  "lote": 2
  },
  {
   "id": "r4_penal_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Último minuto. Penal en contra. Van uno a uno, y todos te miran a vos. El nueve acomoda la pelota. Te sonríe. Vos no. Elegís un palo, y esperás. Patea... ¡y la sacás! Nadie se va a acordar de los noventa minutos. Se van a acordar de esto. Etiquetá al que te atajó un penal así."
+  "temp": 0.9,
+  "t": "Último minuto. Penal en contra. Van uno a uno, y todos te miran a vos. El nueve acomoda la pelota. Te sonríe. Vos no. Elegís un palo, y esperás. Patea... ¡y la sacás! Nadie se va a acordar de los noventa minutos. Se van a acordar de esto. Etiquetá al que te atajó un penal así.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r5_hermano_a",
@@ -69,15 +72,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Tu hermano chico no mira el partido. Te mira a vos. Cómo te parás. Cómo te tirás. Cómo levantás la cabeza, después de un gol. Un día, va a pedir ir al arco. Y va a hacer todo, igual que vos. Por eso, cada sábado, atajás por dos. Mandáselo a tu hermano, o al que te copiaba todo."
+  "t": "Tu hermano chico no mira el partido. Te mira a vos. Cómo te parás. Cómo te tirás. Cómo levantás la cabeza, después de un gol. Un día, va a pedir ir al arco. Y va a hacer todo, igual que vos. Por eso, cada sábado, atajás por dos. Mandáselo a tu hermano, o al que te copiaba todo.",
+  "lote": 2
  },
  {
   "id": "r5_hermano_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Tu hermano chico no mira el partido. Te mira a vos. Cómo te parás. Cómo te tirás. Cómo levantás la cabeza, después de un gol. Un día, va a pedir ir al arco. Y va a hacer todo, igual que vos. Por eso, cada sábado, atajás por dos. Mandáselo a tu hermano, o al que te copiaba todo."
+  "temp": 0.9,
+  "t": "Tu hermano chico no mira el partido. Te mira a vos. Cómo te parás. Cómo te tirás. Cómo levantás la cabeza, después de un gol. Un día, va a pedir ir al arco. Y va a hacer todo, igual que vos. Por eso, cada sábado, atajás por dos. Mandáselo a tu hermano, o al que te copiaba todo.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r6_lejos_a",
@@ -85,15 +91,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "La pelota está en el otro arco. Y vos, ¿qué hacés? Te acomodás los guantes. Le hablás al palo. Contás las palomas. Te acordás de que dejaste la pava prendida. Y de repente: ¡contraataque, tres contra uno! ¿Qué hacés vos, cuando la pelota está lejos? Contalo acá abajo."
+  "t": "La pelota está en el otro arco. Y vos, ¿qué hacés? Te acomodás los guantes. Le hablás al palo. Contás las palomas. Te acordás de que dejaste la pava prendida. Y de repente: ¡contraataque, tres contra uno! ¿Qué hacés vos, cuando la pelota está lejos? Contalo acá abajo.",
+  "lote": 2
  },
  {
   "id": "r6_lejos_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "La pelota está en el otro arco. Y vos, ¿qué hacés? Te acomodás los guantes. Le hablás al palo. Contás las palomas. Te acordás de que dejaste la pava prendida. Y de repente: ¡contraataque, tres contra uno! ¿Qué hacés vos, cuando la pelota está lejos? Contalo acá abajo."
+  "temp": 0.9,
+  "t": "La pelota está en el otro arco. Y vos, ¿qué hacés? Te acomodás los guantes. Le hablás al palo. Contás las palomas. Te acordás de que dejaste la pava prendida. Y de repente: ¡contraataque, tres contra uno! ¿Qué hacés vos, cuando la pelota está lejos? Contalo acá abajo.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r7_numero_a",
@@ -101,15 +110,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Decime qué número usás, y te digo qué arquero sos. El uno: clásico, de los de antes. El doce: suplente, pero con hambre. El veintitrés: te creés campeón del mundo. Y el trece, o uno raro: no le tenés miedo a nada. ¿Cuál usás vos? Dejalo acá abajo."
+  "t": "Decime qué número usás, y te digo qué arquero sos. El uno: clásico, de los de antes. El doce: suplente, pero con hambre. El veintitrés: te creés campeón del mundo. Y el trece, o uno raro: no le tenés miedo a nada. ¿Cuál usás vos? Dejalo acá abajo.",
+  "lote": 2
  },
  {
   "id": "r7_numero_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Decime qué número usás, y te digo qué arquero sos. El uno: clásico, de los de antes. El doce: suplente, pero con hambre. El veintitrés: te creés campeón del mundo. Y el trece, o uno raro: no le tenés miedo a nada. ¿Cuál usás vos? Dejalo acá abajo."
+  "temp": 0.9,
+  "t": "Decime qué número usás, y te digo qué arquero sos. El uno: clásico, de los de antes. El doce: suplente, pero con hambre. El veintitrés: te creés campeón del mundo. Y el trece, o uno raro: no le tenés miedo a nada. ¿Cuál usás vos? Dejalo acá abajo.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r8_frases_a",
@@ -117,15 +129,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Cinco frases, que un arquero no soporta. Uno: ¡era atajable! Dos: andá un ratito al arco. Tres: ¿para qué te tirás, si no llegabas? Cuatro: con esos guantes, ataja cualquiera. Y cinco: tranqui, es solo un gol. ¿Cuál te dijeron más? Dejá el número."
+  "t": "Cinco frases, que un arquero no soporta. Uno: ¡era atajable! Dos: andá un ratito al arco. Tres: ¿para qué te tirás, si no llegabas? Cuatro: con esos guantes, ataja cualquiera. Y cinco: tranqui, es solo un gol. ¿Cuál te dijeron más? Dejá el número.",
+  "lote": 2
  },
  {
   "id": "r8_frases_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Cinco frases, que un arquero no soporta. Uno: ¡era atajable! Dos: andá un ratito al arco. Tres: ¿para qué te tirás, si no llegabas? Cuatro: con esos guantes, ataja cualquiera. Y cinco: tranqui, es solo un gol. ¿Cuál te dijeron más? Dejá el número."
+  "temp": 0.9,
+  "t": "Cinco frases, que un arquero no soporta. Uno: ¡era atajable! Dos: andá un ratito al arco. Tres: ¿para qué te tirás, si no llegabas? Cuatro: con esos guantes, ataja cualquiera. Y cinco: tranqui, es solo un gol. ¿Cuál te dijeron más? Dejá el número.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r9_nunca_primera_a",
@@ -133,15 +148,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Nunca llegó a primera. Nunca salió en la tele. Pero cada sábado, a las tres, estaba en el arco del potrero. Con los guantes rotos. Con la rodilla raspada. Atajando como si fuera una final. Hay arqueros que no necesitan un estadio. Mandáselo al mejor arquero que conocés, aunque nadie lo conozca."
+  "t": "Nunca llegó a primera. Nunca salió en la tele. Pero cada sábado, a las tres, estaba en el arco del potrero. Con los guantes rotos. Con la rodilla raspada. Atajando como si fuera una final. Hay arqueros que no necesitan un estadio. Mandáselo al mejor arquero que conocés, aunque nadie lo conozca.",
+  "lote": 2
  },
  {
   "id": "r9_nunca_primera_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Nunca llegó a primera. Nunca salió en la tele. Pero cada sábado, a las tres, estaba en el arco del potrero. Con los guantes rotos. Con la rodilla raspada. Atajando como si fuera una final. Hay arqueros que no necesitan un estadio. Mandáselo al mejor arquero que conocés, aunque nadie lo conozca."
+  "temp": 0.9,
+  "t": "Nunca llegó a primera. Nunca salió en la tele. Pero cada sábado, a las tres, estaba en el arco del potrero. Con los guantes rotos. Con la rodilla raspada. Atajando como si fuera una final. Hay arqueros que no necesitan un estadio. Mandáselo al mejor arquero que conocés, aunque nadie lo conozca.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r10_tipos_gol_a",
@@ -149,15 +167,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, haciéndose el lesionado. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas."
+  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, haciéndose el lesionado. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas.",
+  "lote": 2
  },
  {
   "id": "r10_tipos_gol_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, haciéndose el lesionado. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas."
+  "temp": 0.9,
+  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, haciéndose el lesionado. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r11_pared_a",
@@ -165,15 +186,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Una pared, y una pelota de tenis. Es todo lo que necesitás, para entrenar los reflejos. Uno: tirala contra la pared, y agarrala con las dos manos. Dos: ahora, con una sola. Tres: acercate un paso más, cada diez tiros. Diez minutos por día. Guardalo, y probalo esta semana."
+  "t": "Una pared, y una pelota de tenis. Es todo lo que necesitás, para entrenar los reflejos. Uno: tirala contra la pared, y agarrala con las dos manos. Dos: ahora, con una sola. Tres: acercate un paso más, cada diez tiros. Diez minutos por día. Guardalo, y probalo esta semana.",
+  "lote": 2
  },
  {
   "id": "r11_pared_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Una pared, y una pelota de tenis. Es todo lo que necesitás, para entrenar los reflejos. Uno: tirala contra la pared, y agarrala con las dos manos. Dos: ahora, con una sola. Tres: acercate un paso más, cada diez tiros. Diez minutos por día. Guardalo, y probalo esta semana."
+  "temp": 0.9,
+  "t": "Una pared, y una pelota de tenis. Es todo lo que necesitás, para entrenar los reflejos. Uno: tirala contra la pared, y agarrala con las dos manos. Dos: ahora, con una sola. Tres: acercate un paso más, cada diez tiros. Diez minutos por día. Guardalo, y probalo esta semana.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r12_decis_pensas_a",
@@ -181,15 +205,18 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Lo que dice un arquero, y lo que piensa. Dice: tranquilos, la tengo. Piensa: ¡no la tengo! Dice: era imposible. Piensa: era mía. Dice: ¡bien, defensa! Piensa: casi me matan. Dice: no me dolió. Piensa: no siento los dedos. ¿Cuál dijiste vos? Comentalo."
+  "t": "Lo que dice un arquero, y lo que piensa. Dice: tranquilos, la tengo. Piensa: ¡no la tengo! Dice: era imposible. Piensa: era mía. Dice: ¡bien, defensa! Piensa: casi me matan. Dice: no me dolió. Piensa: no siento los dedos. ¿Cuál dijiste vos? Comentalo.",
+  "lote": 2
  },
  {
   "id": "r12_decis_pensas_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Lo que dice un arquero, y lo que piensa. Dice: tranquilos, la tengo. Piensa: ¡no la tengo! Dice: era imposible. Piensa: era mía. Dice: ¡bien, defensa! Piensa: casi me matan. Dice: no me dolió. Piensa: no siento los dedos. ¿Cuál dijiste vos? Comentalo."
+  "temp": 0.9,
+  "t": "Lo que dice un arquero, y lo que piensa. Dice: tranquilos, la tengo. Piensa: ¡no la tengo! Dice: era imposible. Piensa: era mía. Dice: ¡bien, defensa! Piensa: casi me matan. Dice: no me dolió. Piensa: no siento los dedos. ¿Cuál dijiste vos? Comentalo.",
+  "lote": 2,
+  "modo": "porteno"
  },
  {
   "id": "r13_segundo_a",
@@ -197,14 +224,47 @@
   "k": 0,
   "seed": 71,
   "temp": 0.95,
-  "t": "Antes de cada partido, hay un segundo. Te atás los botines. Te ponés los guantes. Y te quedás solo, mirando el arco. Nadie sabe lo que pasa en ese segundo. Ahí decidís, que hoy no te hacen un gol. Etiquetá al arquero que tiene ese segundo."
+  "t": "Antes de cada partido, hay un segundo. Te atás los botines. Te ponés los guantes. Y te quedás solo, mirando el arco. Nadie sabe lo que pasa en ese segundo. Ahí decidís, que hoy no te hacen un gol. Etiquetá al arquero que tiene ese segundo.",
+  "lote": 2
  },
  {
   "id": "r13_segundo_b",
   "s": "01523",
   "k": 1,
   "seed": 72,
-  "temp": 0.95,
-  "t": "Antes de cada partido, hay un segundo. Te atás los botines. Te ponés los guantes. Y te quedás solo, mirando el arco. Nadie sabe lo que pasa en ese segundo. Ahí decidís, que hoy no te hacen un gol. Etiquetá al arquero que tiene ese segundo."
+  "temp": 0.9,
+  "t": "Antes de cada partido, hay un segundo. Te atás los botines. Te ponés los guantes. Y te quedás solo, mirando el arco. Nadie sabe lo que pasa en ese segundo. Ahí decidís, que hoy no te hacen un gol. Etiquetá al arquero que tiene ese segundo.",
+  "lote": 2,
+  "modo": "porteno"
+ },
+ {
+  "id": "r1_ultimo_c",
+  "s": "01523",
+  "k": 2,
+  "seed": 73,
+  "temp": 0.9,
+  "modo": "porteno",
+  "lote": 2,
+  "t": "Te elegían último. Todos los sábados. Hasta que un día, faltó el arquero. Y el dueño de la pelota dijo: ¡andá vos! Primera pelota: en la cara. Segunda: la sacaste con la punta de los dedos. Y a la tercera, ya nadie se reía. Ese día, no te eligieron ellos. Te eligió el arco. Mandáselo al que elegían último."
+ },
+ {
+  "id": "r2_te_mandaron_c",
+  "s": "01523",
+  "k": 2,
+  "seed": 73,
+  "temp": 0.9,
+  "modo": "porteno",
+  "lote": 2,
+  "t": "Si alguien te mandó este video, piensa que sos el mejor arquero que conoce. Porque fuiste al arco, cuando nadie quería. Porque te comiste pelotazos, y no te quejaste nunca. Porque te hicieron un gol, y levantaste la cabeza. Y porque el sábado, vas a volver. Ahora te toca a vos. Mandáselo a otro arquero, que se lo merezca."
+ },
+ {
+  "id": "r3_defensores_c",
+  "s": "01523",
+  "k": 2,
+  "seed": 73,
+  "temp": 0.9,
+  "modo": "porteno",
+  "lote": 2,
+  "t": "Cinco defensores, que todo arquero tuvo. Uno: el que te la toca para atrás, sin mirar. Dos: el que grita ¡tuya!, y era de él. Tres: el que se da vuelta, cuando patean. Cuatro: el que mira el rebote, como si fuera la tele. Y cinco: el que la mete en contra, y encima te mira a vos. ¿Cuál te tocó? Etiquetalo acá abajo."
  }
 ]
