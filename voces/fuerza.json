@@ -356,5 +356,41 @@
   "temp": 0.95,
   "lote": 8,
   "t": "Este año te van a hacer goles. Muchos. Y está bien. Porque cada uno, te va a enseñar dónde pararte. Vas a entrenar con frío. Con calor. Solo, cuando nadie mira. Y un día, en el minuto noventa, ¡la vas a sacar! Este año es tuyo, arquero. ¿Estás listo? Mandáselo al que arranca la temporada con todo."
+ },
+ {
+  "id": "r4_penal_v3",
+  "s": "01523",
+  "k": 1,
+  "seed": 200,
+  "temp": 0.95,
+  "lote": 9,
+  "t": "Último minuto. Penal en contra. Van uno a uno, y todos te miran a vos. El nueve acomoda la pelota. Te sonríe. Vos no. Elegís un palo, y esperás. Patea... ¡y la sacás! Nadie se va a acordar de los noventa minutos. Se van a acordar de esto. Mandáselo al que te atajó un penal así."
+ },
+ {
+  "id": "r6_lejos_v3",
+  "s": "01523",
+  "k": 1,
+  "seed": 207,
+  "temp": 0.95,
+  "lote": 9,
+  "t": "La pelota está en el otro arco. Y vos, ¿qué hacés? Te acomodás los guantes. Le hablás al palo. Contás las palomas. Te acordás de que dejaste la pava prendida. Y de repente: ¡contraataque, tres contra uno! Mandáselo al arquero que hace esto."
+ },
+ {
+  "id": "r12_decis_pensas_v3",
+  "s": "01523",
+  "k": 1,
+  "seed": 214,
+  "temp": 0.95,
+  "lote": 9,
+  "t": "Lo que dice un arquero, y lo que piensa. Dice: tranquilos, la tengo. Piensa: ¡no la tengo! Dice: era imposible. Piensa: era mía. Dice: ¡bien, defensa! Piensa: casi me matan. Dice: no me dolió. Piensa: no siento los dedos. Mandáselo a un arquero. Él sabe que es así."
+ },
+ {
+  "id": "r13_segundo_v3",
+  "s": "01523",
+  "k": 1,
+  "seed": 221,
+  "temp": 0.95,
+  "lote": 9,
+  "t": "Antes de cada partido, hay un segundo. Te atás los botines. Te ponés los guantes. Y te quedás solo, mirando el arco. Nadie sabe lo que pasa en ese segundo. Ahí decidís, que hoy no te hacen un gol. Mandáselo al arquero que tiene ese segundo."
  }
 ]
