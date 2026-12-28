@@ -1,0 +1,10 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+[0;93m2026-12-28 07:23:16.218132964 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.89it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.09s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.09s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz r15_temporada_a 15.9 s en 109
+tiempos r15_temporada_a.wav Este año te van a hacer goles, muchos y está bien, porque cada uno te va a enseñar dónde pararte. Vas a entrenar con frío, con calor, solo cuando nadie mira y un día en el minuto 90 la vas a sacar. Este año es tuyo, arquero, ¿está listo? Mandáselo al que arranca la temporada con todo.
