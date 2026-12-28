@@ -10,8 +10,8 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: {parte: [0, 1]}
-    env: {LOTE: '3', PARTE: '${{ matrix.parte }}', PARTES: '2'}
+      matrix: {parte: [0]}
+    env: {LOTE: '4', PARTE: '${{ matrix.parte }}', PARTES: '1'}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}

@@ -284,5 +284,23 @@
   "temp": 0.95,
   "lote": 3,
   "t": "Estamos buscando con quién colaborar. Y queremos que lo decidan ustedes. ¿Un arquero que admirás? ¿Un creador de contenido que te hace reír? ¿O el arquero de tu barrio, que nadie conoce? Etiquetalo acá abajo. Leemos todos los comentarios."
+ },
+ {
+  "id": "r10_tipos_gol_c",
+  "s": "01523",
+  "k": 0,
+  "seed": 75,
+  "temp": 0.95,
+  "lote": 4,
+  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, y pide el médico. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas."
+ },
+ {
+  "id": "r10_tipos_gol_d",
+  "s": "01523",
+  "k": 1,
+  "seed": 76,
+  "temp": 0.95,
+  "lote": 4,
+  "t": "Te hacen un gol. Y hay cuatro tipos de arquero. Uno: el que le grita a toda la defensa. Dos: el que mira el piso, como si hubiera un pozo. Tres: el que se queda tirado, y pide el médico. Y cuatro: el que saca rápido del medio, como si nada. ¿Cuál sos vos? Dejá el número, y no mientas."
  }
 ]
