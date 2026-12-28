@@ -11,6 +11,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
       - run: |
           mkdir -p /tmp/c; cd /tmp/c
           for h in openslr.trmal.net openslr.elda.org openslr.magicdatatech.com; do
