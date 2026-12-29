@@ -1,0 +1,10 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+[0;93m2026-12-29 03:41:20.208669666 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  9.20it/s]Fetching 4 files: 100%|██████████| 4/4 [00:07<00:00,  1.79s/it]Fetching 4 files: 100%|██████████| 4/4 [00:07<00:00,  1.79s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz m1_numeros_a 18.1 s en 118
+tiempos m1_numeros_a.wav El 25 nos siguieron casi 2 .000 personas, el 26 .300, el 27, más de 500 y ayer unas 300. Fue el día que menos crecimos desde que explotó la cuenta y sí duele, pero un arquero que se come un gol no se va de la cancha, vuelve a la línea y espera la próxima. Mandáselo a un arquero que nunca bajó los brazos.
