@@ -437,5 +437,59 @@
   "temp": 0.95,
   "lote": 10,
   "t": "Cuando ganan, abrazan al que hizo el gol. Cuando pierden, miran al arquero. Nadie se acuerda de las tres que sacaste antes. Vos sí. Y con eso alcanza. Mandáselo a un arquero que sacó tres y nadie se acuerda."
+ },
+ {
+  "id": "m1_numeros_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 411,
+  "temp": 0.95,
+  "lote": 11,
+  "t": "El veinticinco, nos siguieron casi dos mil personas. El veintiséis, mil trescientas. El veintisiete, más de quinientas. Y ayer, unas trescientas. Fue el día que menos crecimos desde que explotó la cuenta. Y sí, duele. Pero un arquero que se come un gol, no se va de la cancha. Vuelve a la línea, y espera la próxima. Mandáselo a un arquero que nunca bajó los brazos."
+ },
+ {
+  "id": "m1_numeros_b",
+  "s": "01523",
+  "k": 1,
+  "seed": 422,
+  "temp": 0.9,
+  "lote": 11,
+  "t": "El veinticinco, nos siguieron casi dos mil personas. El veintiséis, mil trescientas. El veintisiete, más de quinientas. Y ayer, unas trescientas. Fue el día que menos crecimos desde que explotó la cuenta. Y sí, duele. Pero un arquero que se come un gol, no se va de la cancha. Vuelve a la línea, y espera la próxima. Mandáselo a un arquero que nunca bajó los brazos."
+ },
+ {
+  "id": "m2_gol_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 433,
+  "temp": 0.95,
+  "lote": 11,
+  "t": "Ayer nos hicieron un gol. Fue el día que menos crecimos desde que explotó la cuenta. Y se siente igual que en la cancha: mirás la red, y no entendés qué pasó. Pero ningún arquero cuelga los guantes por un gol. Te levantás, te acomodás los guantes, y volvés al arco. Nosotros también. Mandáselo a un arquero que sabe levantarse después de un gol."
+ },
+ {
+  "id": "m2_gol_b",
+  "s": "01523",
+  "k": 1,
+  "seed": 444,
+  "temp": 0.9,
+  "lote": 11,
+  "t": "Ayer nos hicieron un gol. Fue el día que menos crecimos desde que explotó la cuenta. Y se siente igual que en la cancha: mirás la red, y no entendés qué pasó. Pero ningún arquero cuelga los guantes por un gol. Te levantás, te acomodás los guantes, y volvés al arco. Nosotros también. Mandáselo a un arquero que sabe levantarse después de un gol."
+ },
+ {
+  "id": "m3_vos_a",
+  "s": "01523",
+  "k": 1,
+  "seed": 455,
+  "temp": 0.95,
+  "lote": 11,
+  "t": "Ayer fue el día que menos crecimos desde que explotó la cuenta. Pero no te quiero hablar de los que no llegaron. Te quiero hablar a vos. Al que nos sigue desde el primer video. Al que comentó cuando nadie comentaba. Los guantes todavía no salieron, y vos ya estás acá. Gracias por llegar antes que los guantes. Mandáselo a un arquero que está desde el principio."
+ },
+ {
+  "id": "m3_vos_b",
+  "s": "01523",
+  "k": 1,
+  "seed": 466,
+  "temp": 0.9,
+  "lote": 11,
+  "t": "Ayer fue el día que menos crecimos desde que explotó la cuenta. Pero no te quiero hablar de los que no llegaron. Te quiero hablar a vos. Al que nos sigue desde el primer video. Al que comentó cuando nadie comentaba. Los guantes todavía no salieron, y vos ya estás acá. Gracias por llegar antes que los guantes. Mandáselo a un arquero que está desde el principio."
  }
 ]
