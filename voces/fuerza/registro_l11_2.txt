@@ -1,0 +1,9 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.60it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]Fetching 4 files: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz m2_gol_a 16.3 s en 106
+tiempos m2_gol_a.wav Ayer nos hicieron un gol, fue el día que menos crecimos desde que explotó la cuenta, y se siente igual que en la cancha, miras la red, y no entendés qué pasó, pero ningún arquero cuelga los guantes por un gol, te levantaste a acomodar los guantes y volvés al arco, nosotros también, mandáselo a un arquero que sabe levantarse después de un gol.
