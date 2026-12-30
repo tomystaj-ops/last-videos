@@ -1,0 +1,11 @@
+name: Ping runners
+on:
+  push:
+    paths: ['.github/workflows/ping.yml']
+jobs:
+  p:
+    strategy:
+      matrix: {os: [ubuntu-latest, ubuntu-24.04, ubuntu-22.04, ubuntu-24.04-arm]}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - run: nproc; echo ok
