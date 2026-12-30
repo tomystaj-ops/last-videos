@@ -1,0 +1,10 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+[0;93m2026-12-30 23:45:24.188746730 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  7.10it/s]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.13s/it]Fetching 4 files: 100%|██████████| 4/4 [00:04<00:00,  1.13s/it]
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+voz d3_7500_f 13.2 s en 97
+tiempos d3_7500_f.wav ¿Te quedaste afuera del descuento? ¡Para! Nos volvimos locos. El descuento que iba a ser solo para los primeros 2000. Ahora es para los primeros 7500. Seguinos y manda reservo por privado. Reservares gratis, mandáselo a tu compañero de arco, que no se quede afuera.
