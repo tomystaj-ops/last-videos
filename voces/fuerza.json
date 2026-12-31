@@ -551,5 +551,45 @@
 "modo": "porteno",
 "lote": 12,
 "t": "¿Te quedaste afuera del descuento? ¡Pará! ¡Nos volvimos locos! El descuento que iba a ser solo para los primeros dos mil, ahora es para los primeros... ¡siete mil quinientos! ¡Seguinos, y mandá reservo por privado! ¡Reservar es gratis! Mandáselo a tu compañero de arco, ¡que no se quede afuera!"
+},
+{
+"id": "a1_argentinos_a",
+"s": "01523",
+"k": 0,
+"seed": 131,
+"temp": 0.95,
+"modo": "porteno",
+"lote": 13,
+"t": "¿Dónde están los arqueros argentinos? Los de la cancha de tierra, a las ocho. Los del bondi de visitante. Los del barro, un domingo de ascenso. Los que escucharon ¡salí, arquero!, desde el alambrado. Los que gritaron el penal del Dibu, como propio. Somos LAST. La última línea. Hecha acá. Mandáselo a un arquero argentino."
+},
+{
+"id": "a1_argentinos_b",
+"s": "01523",
+"k": 1,
+"seed": 132,
+"temp": 0.95,
+"modo": "porteno",
+"lote": 13,
+"t": "¿Dónde están los arqueros argentinos? Los de la cancha de tierra, a las ocho. Los del bondi de visitante. Los del barro, un domingo de ascenso. Los que escucharon ¡salí, arquero!, desde el alambrado. Los que gritaron el penal del Dibu, como propio. Somos LAST. La última línea. Hecha acá. Mandáselo a un arquero argentino."
+},
+{
+"id": "a1_argentinos_c",
+"s": "01523",
+"k": 1,
+"seed": 133,
+"temp": 0.95,
+"modo": "fuerza",
+"lote": 13,
+"t": "¿Dónde están los arqueros argentinos? Los de la cancha de tierra, a las ocho. Los del bondi de visitante. Los del barro, un domingo de ascenso. Los que escucharon ¡salí, arquero!, desde el alambrado. Los que gritaron el penal del Dibu, como propio. Somos LAST. La última línea. Hecha acá. Mandáselo a un arquero argentino."
+},
+{
+"id": "a1_argentinos_d",
+"s": "01523",
+"k": 0,
+"seed": 134,
+"temp": 0.95,
+"modo": "fuerza",
+"lote": 13,
+"t": "¿Dónde están los arqueros argentinos? Los de la cancha de tierra, a las ocho. Los del bondi de visitante. Los del barro, un domingo de ascenso. Los que escucharon ¡salí, arquero!, desde el alambrado. Los que gritaron el penal del Dibu, como propio. Somos LAST. La última línea. Hecha acá. Mandáselo a un arquero argentino."
 }
 ]
