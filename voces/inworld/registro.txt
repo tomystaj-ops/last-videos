@@ -1,0 +1,7 @@
+lista de https://api.inworld.ai/voices/v1/voices?languages=ES_ES&pageSize=200
+voz ultb_1 {'processedCharactersCount': 378, 'modelId': 'inworld-tts-2'}
+voz ultb_2 {'processedCharactersCount': 378, 'modelId': 'inworld-tts-2'}
+voz ultb_3 {'processedCharactersCount': 378, 'modelId': 'inworld-tts-2'}
+voz bienb_1 {'processedCharactersCount': 389, 'modelId': 'inworld-tts-2'}
+voz bienb_2 {'processedCharactersCount': 389, 'modelId': 'inworld-tts-2'}
+voz bienb_3 {'processedCharactersCount': 389, 'modelId': 'inworld-tts-2'}
