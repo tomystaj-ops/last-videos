@@ -1,5 +1,0 @@
-lista de https://api.inworld.ai/voices/v1/voices?languages=ES_ES&pageSize=200
-voz ella_1 {'processedCharactersCount': 431, 'modelId': 'inworld-tts-2'}
-voz ella_2 {'processedCharactersCount': 431, 'modelId': 'inworld-tts-2'}
-voz ella_3 {'processedCharactersCount': 431, 'modelId': 'inworld-tts-2'}
-voz ella_fin {'processedCharactersCount': 81, 'modelId': 'inworld-tts-2'}
