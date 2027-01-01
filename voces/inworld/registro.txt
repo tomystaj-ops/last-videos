@@ -1,0 +1,16 @@
+lista de https://api.inworld.ai/voices/v1/voices?languages=ES_ES&pageSize=200
+voz ult_1 {'processedCharactersCount': 372, 'modelId': 'inworld-tts-2'}
+voz ult_2 {'processedCharactersCount': 372, 'modelId': 'inworld-tts-2'}
+voz ult_3 {'processedCharactersCount': 372, 'modelId': 'inworld-tts-2'}
+voz bien_1 {'processedCharactersCount': 350, 'modelId': 'inworld-tts-2'}
+voz bien_2 {'processedCharactersCount': 350, 'modelId': 'inworld-tts-2'}
+voz bien_3 {'processedCharactersCount': 350, 'modelId': 'inworld-tts-2'}
+voz contar_1 {'processedCharactersCount': 390, 'modelId': 'inworld-tts-2'}
+voz contar_2 {'processedCharactersCount': 390, 'modelId': 'inworld-tts-2'}
+voz contar_3 {'processedCharactersCount': 390, 'modelId': 'inworld-tts-2'}
+voz ult_f_1 {'processedCharactersCount': 97, 'modelId': 'inworld-tts-2'}
+voz ult_f_2 {'processedCharactersCount': 97, 'modelId': 'inworld-tts-2'}
+voz bien_f_1 {'processedCharactersCount': 131, 'modelId': 'inworld-tts-2'}
+voz bien_f_2 {'processedCharactersCount': 131, 'modelId': 'inworld-tts-2'}
+voz contar_f_1 {'processedCharactersCount': 51, 'modelId': 'inworld-tts-2'}
+voz contar_f_2 {'processedCharactersCount': 51, 'modelId': 'inworld-tts-2'}
