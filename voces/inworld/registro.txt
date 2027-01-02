@@ -1,0 +1,4 @@
+lista de https://api.inworld.ai/voices/v1/voices?languages=ES_ES&pageSize=200
+voz casi_a {'processedCharactersCount': 1002, 'modelId': 'inworld-tts-2'}
+voz casi_b {'processedCharactersCount': 1020, 'modelId': 'inworld-tts-2'}
+voz casi_c {'processedCharactersCount': 957, 'modelId': 'inworld-tts-2'}
