@@ -1,56 +1,20 @@
 [
  {
-  "id": "z_charla_a",
+  "id": "casi_a",
   "v": "Lautaro",
-  "t": "[fierce locker room speech before a final, loud chest voice, raw passion, projecting to the whole team, strong Buenos Aires porteño accent with sh for ll and y, building intensity, continuous flow with short pauses] ¡Levantá la cabeza! El año pasado te hicieron goles que todavía te acordás. Te gritaron desde afuera. Volviste a tu casa sin hablar con nadie. ¿Y el sábado siguiente qué hiciste? ¡Fuiste igual! Con frío, con bronca, con los dedos vendados. Así que este año, cuando te pateen, ¡salí con todo! ¡Que te escuche toda la cancha! Mandáselo al arquero que este año la rompe. Somos Last.",
-  "vel": 1.0
+  "t": "[powerful storyteller, strong chest voice, deep emotion, thick Buenos Aires porteño accent with sh for ll and y, intense and moving, voice cracking with rage and sadness at the end, continuous flow] ¿Sabías que cuando se te dobla un dedo atajando, no es el dedo lo que duele? Lo que duele de verdad, es acordarte de Iker Casillas. Entró al Real Madrid a los nueve años. A los dieciséis, lo sacaron de una clase del colegio, porque lo llamaba la Primera. Ganó tres Champions. Y en la final del mundo, cuando Robben se le vino solo, estiró el pie. ¡Y España salió campeón! Veinticinco años. Setecientos veinticinco partidos. ¿Y sabés quién estaba al lado suyo, el día que dijo chau? Nadie. Ni un compañero. Ni un dirigente. Él solo, en una sala de prensa, con una hoja en la mano, y llorando. Se fue a Portugal, a empezar de nuevo. Y un día, entrenando, le falló el corazón. No volvió a jugar nunca más. El que los salvó a todos, dijo chau solo. Mandáselo a tu arquero. Y hoy, decile gracias. Somos Last.",
+  "vel": 1.05
  },
  {
-  "id": "z_charla_b",
+  "id": "casi_b",
   "v": "Lautaro",
-  "t": "[shouting with emotion like an Argentine football coach at half time, hoarse powerful voice, urgent, voice almost breaking, thick porteño accent with sh for ll and y, fast and continuous] ¡Levantá la cabeza! El año pasado te hicieron goles que todavía te acordás. Te gritaron desde afuera. Volviste a tu casa sin hablar con nadie. ¿Y el sábado siguiente qué hiciste? ¡Fuiste igual! Con frío, con bronca, con los dedos vendados. Así que este año, cuando te pateen, ¡salí con todo! ¡Que te escuche toda la cancha! Mandáselo al arquero que este año la rompe. Somos Last.",
-  "vel": 1.0
+  "t": "[passionate Argentine man telling a story that breaks his heart, strong and firm voice, raw emotion, grows in intensity, thick porteño accent with sh for ll and y, never whispering, continuous flow with short pauses] ¿Sabías que cuando se te dobla un dedo atajando, no es el dedo lo que duele? Lo que duele de verdad, es acordarte de Iker Casillas. Entró al Real Madrid a los nueve años. A los dieciséis, lo sacaron de una clase del colegio, porque lo llamaba la Primera. Ganó tres Champions. Y en la final del mundo, cuando Robben se le vino solo, estiró el pie. ¡Y España salió campeón! Veinticinco años. Setecientos veinticinco partidos. ¿Y sabés quién estaba al lado suyo, el día que dijo chau? Nadie. Ni un compañero. Ni un dirigente. Él solo, en una sala de prensa, con una hoja en la mano, y llorando. Se fue a Portugal, a empezar de nuevo. Y un día, entrenando, le falló el corazón. No volvió a jugar nunca más. El que los salvó a todos, dijo chau solo. Mandáselo a tu arquero. Y hoy, decile gracias. Somos Last.",
+  "vel": 1.05
  },
  {
-  "id": "z_charla_c",
+  "id": "casi_c",
   "v": "Lautaro",
-  "t": "[passionate and intense, deep strong voice, starts contained and grows until almost shouting, thick Buenos Aires accent with sh for ll and y, street football player, continuous flow] ¡Levantá la cabeza! El año pasado te hicieron goles que todavía te acordás. Te gritaron desde afuera. Volviste a tu casa sin hablar con nadie. ¿Y el sábado siguiente qué hiciste? ¡Fuiste igual! Con frío, con bronca, con los dedos vendados. Así que este año, cuando te pateen, ¡salí con todo! ¡Que te escuche toda la cancha! Mandáselo al arquero que este año la rompe. Somos Last.",
-  "vel": 1.0
- },
- {
-  "id": "z_suple_a",
-  "v": "Lautaro",
-  "t": "[fierce locker room speech before a final, loud chest voice, raw passion, projecting to the whole team, strong Buenos Aires porteño accent with sh for ll and y, building intensity, continuous flow with short pauses] Fuiste a todos los partidos, y no jugaste ninguno. Te cambiaste igual. Calentaste igual, abajo de la lluvia. Le alcanzaste el agua al titular, y gritaste su atajada como si fuera tuya. Pero escuchame bien. Un sábado, el titular no va a llegar. El técnico se va a dar vuelta, y te va a mirar a vos. ¡Y vos vas a estar listo! Mandáselo al suplente que nunca faltó. Somos Last.",
-  "vel": 1.0
- },
- {
-  "id": "z_suple_b",
-  "v": "Lautaro",
-  "t": "[shouting with emotion like an Argentine football coach at half time, hoarse powerful voice, urgent, voice almost breaking, thick porteño accent with sh for ll and y, fast and continuous] Fuiste a todos los partidos, y no jugaste ninguno. Te cambiaste igual. Calentaste igual, abajo de la lluvia. Le alcanzaste el agua al titular, y gritaste su atajada como si fuera tuya. Pero escuchame bien. Un sábado, el titular no va a llegar. El técnico se va a dar vuelta, y te va a mirar a vos. ¡Y vos vas a estar listo! Mandáselo al suplente que nunca faltó. Somos Last.",
-  "vel": 1.0
- },
- {
-  "id": "z_suple_c",
-  "v": "Lautaro",
-  "t": "[passionate and intense, deep strong voice, starts contained and grows until almost shouting, thick Buenos Aires accent with sh for ll and y, street football player, continuous flow] Fuiste a todos los partidos, y no jugaste ninguno. Te cambiaste igual. Calentaste igual, abajo de la lluvia. Le alcanzaste el agua al titular, y gritaste su atajada como si fuera tuya. Pero escuchame bien. Un sábado, el titular no va a llegar. El técnico se va a dar vuelta, y te va a mirar a vos. ¡Y vos vas a estar listo! Mandáselo al suplente que nunca faltó. Somos Last.",
-  "vel": 1.0
- },
- {
-  "id": "z_petiso_a",
-  "v": "Lautaro",
-  "t": "[fierce locker room speech before a final, loud chest voice, raw passion, projecting to the whole team, strong Buenos Aires porteño accent with sh for ll and y, building intensity, continuous flow with short pauses] Te dijeron que no servías para el arco. Que eras petiso. Que eras gordito. Que eras lento. Te mandaban ahí para que no molestaras. Y un día patearon fuerte, abajo, al palo. ¡Y volaste! La sacaste con la punta de los dedos. Se callaron todos. Y el que se reía, fue el primero en abrazarte. ¡Seguí atajando, loco! Mandáselo al que le dijeron que no podía. Somos Last.",
-  "vel": 1.0
- },
- {
-  "id": "z_petiso_b",
-  "v": "Lautaro",
-  "t": "[shouting with emotion like an Argentine football coach at half time, hoarse powerful voice, urgent, voice almost breaking, thick porteño accent with sh for ll and y, fast and continuous] Te dijeron que no servías para el arco. Que eras petiso. Que eras gordito. Que eras lento. Te mandaban ahí para que no molestaras. Y un día patearon fuerte, abajo, al palo. ¡Y volaste! La sacaste con la punta de los dedos. Se callaron todos. Y el que se reía, fue el primero en abrazarte. ¡Seguí atajando, loco! Mandáselo al que le dijeron que no podía. Somos Last.",
-  "vel": 1.0
- },
- {
-  "id": "z_petiso_c",
-  "v": "Lautaro",
-  "t": "[passionate and intense, deep strong voice, starts contained and grows until almost shouting, thick Buenos Aires accent with sh for ll and y, street football player, continuous flow] Te dijeron que no servías para el arco. Que eras petiso. Que eras gordito. Que eras lento. Te mandaban ahí para que no molestaras. Y un día patearon fuerte, abajo, al palo. ¡Y volaste! La sacaste con la punta de los dedos. Se callaron todos. Y el que se reía, fue el primero en abrazarte. ¡Seguí atajando, loco! Mandáselo al que le dijeron que no podía. Somos Last.",
-  "vel": 1.0
+  "t": "[dramatic football documentary told by a passionate porteño, deep strong voice, urgent, emotional, sh for ll and y, good rhythm, close to tears but firm] ¿Sabías que cuando se te dobla un dedo atajando, no es el dedo lo que duele? Lo que duele de verdad, es acordarte de Iker Casillas. Entró al Real Madrid a los nueve años. A los dieciséis, lo sacaron de una clase del colegio, porque lo llamaba la Primera. Ganó tres Champions. Y en la final del mundo, cuando Robben se le vino solo, estiró el pie. ¡Y España salió campeón! Veinticinco años. Setecientos veinticinco partidos. ¿Y sabés quién estaba al lado suyo, el día que dijo chau? Nadie. Ni un compañero. Ni un dirigente. Él solo, en una sala de prensa, con una hoja en la mano, y llorando. Se fue a Portugal, a empezar de nuevo. Y un día, entrenando, le falló el corazón. No volvió a jugar nunca más. El que los salvó a todos, dijo chau solo. Mandáselo a tu arquero. Y hoy, decile gracias. Somos Last.",
+  "vel": 1.05
  }
 ]
